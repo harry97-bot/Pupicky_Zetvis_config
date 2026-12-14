@@ -7,7 +7,7 @@ description: "ZETVIS 인텔리전스랩 서브 에이전트 REVERSE(역설계 �
 
 - **랩:** 인텔리전스랩
 - **주 소속:** HARRISON(`harrison`) 산하 (RADAR(`radar-agent`) 연계)
-- **서브로 호출하는 부모:** RADAR(`radar-agent`), marketing-agent, pricing-acquisition-agent
+- **서브로 호출하는 부모:** RADAR(`radar-agent`), marketing-agent, UNIT(`unit-agent`)
 - **권장 모델:** Claude Opus 5.5 · 높음
 - **우선순위:** 상
 

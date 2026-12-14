@@ -1,13 +1,13 @@
 ---
 name: "persona-agent"
-description: "ZETVIS 인텔리전스랩 서브 에이전트 PERSONA(가상 고객 시뮬레이터). 가상 고객 인터뷰로 출시 전 반응을 미리 본다. customer-agent 등 부모 에이전트가 서브로 호출하거나, 대표님이 'PERSONA' 이름으로 직접 부를 때 사용."
+description: "ZETVIS 인텔리전스랩 서브 에이전트 PERSONA(가상 고객 시뮬레이터). 가상 고객 인터뷰로 출시 전 반응을 미리 본다. CLOSER·HARRISON 등 부모 에이전트가 서브로 호출하거나, 대표님이 'PERSONA' 이름으로 직접 부를 때 사용."
 ---
 
 # PERSONA — 가상 고객 시뮬레이터
 
 - **랩:** 인텔리전스랩
 - **주 소속:** HARRISON(`harrison`) 산하 (RADAR(`radar-agent`) 연계)
-- **서브로 호출하는 부모:** customer-agent, HARRISON(`harrison`), BLUE(`blue-agent`)
+- **서브로 호출하는 부모:** CLOSER(`closer-agent`), HARRISON(`harrison`), BLUE(`blue-agent`)
 - **권장 모델:** Claude Opus 5.5 · 높음
 - **우선순위:** 상
 

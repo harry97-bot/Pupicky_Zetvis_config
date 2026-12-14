@@ -1,13 +1,13 @@
 ---
 name: "triz-agent"
-description: "ZETVIS 발명혁신랩 서브 에이전트 TRIZ(모순 해결사). \"A를 올리면 B가 나빠지는\" 모순을 원리로 해결한다. FORGE·inventory-agent·specialty-agent 등 부모 에이전트가 서브로 호출하거나, 대표님이 'TRIZ' 이름으로 직접 부를 때 사용."
+description: "ZETVIS 발명혁신랩 서브 에이전트 TRIZ(모순 해결사). \"A를 올리면 B가 나빠지는\" 모순을 원리로 해결한다. FORGE·ops-agent·PRIME 등 부모 에이전트가 서브로 호출하거나, 대표님이 'TRIZ' 이름으로 직접 부를 때 사용."
 ---
 
 # TRIZ — 모순 해결사
 
 - **랩:** 발명혁신랩
 - **주 소속:** ZARVIS(`zarvis-orchestrator`) 직속
-- **서브로 호출하는 부모:** FORGE(`forge`), inventory-agent, specialty-agent
+- **서브로 호출하는 부모:** FORGE(`forge`), ops-agent, PRIME(`prime-agent`)
 - **권장 모델:** Claude Opus 5.5 · 높음
 - **우선순위:** 중
 

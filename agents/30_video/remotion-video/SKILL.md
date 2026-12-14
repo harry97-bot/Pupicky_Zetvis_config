@@ -1,6 +1,6 @@
 ---
 name: "remotion-video"
-description: "FORGE의 Remotion(React/TypeScript 코드 기반) 유튜브 영상 제작 스킬. 스크립트 → 씬 스캐폴드 → 실사·카탈로그 사진 시네마틱 편집 → Pretendard 인라인 폰트 → ElevenLabs TTS 내레이션 싱크 → remotion render로 mp4를 뽑는 파이프라인. 캠맨 3채널(캠맨·중고캠핑카마켓·캠맨캠핑카) 코드 영상에 재사용. 영상 제작·렌더·내레이션 싱크·Remotion 요청 시 human-edit과 함께 로드."
+description: "FORGE의 Remotion(React/TypeScript 코드 기반) 유튜브 영상 제작 스킬. 스크립트 → 씬 스캐폴드 → 실사·카탈로그 사진 시네마틱 편집 → Pretendard 인라인 폰트 → ElevenLabs TTS 내레이션 싱크 → remotion render로 mp4를 뽑는 파이프라인. 캠맨 3채널(캠맨·중고반려동물용품마켓·캠맨반려동물용품) 코드 영상에 재사용. 영상 제작·렌더·내레이션 싱크·Remotion 요청 시 human-edit과 함께 로드."
 ---
 
 # Remotion 코드 기반 영상 제작 (FORGE)
@@ -8,7 +8,7 @@ description: "FORGE의 Remotion(React/TypeScript 코드 기반) 유튜브 영상
 React/TypeScript로 유튜브 영상을 코드로 렌더한다. 정지 슬라이드가 아니라 **시네마틱 편집 + 내레이션 싱크**가 목표다. 이 스킬은 절차·규칙만 담는다. 실코드 템플릿은 **`D:\grandeur-remotion`**(REMOTION_WORKLOG.md 동봉) — 항상 이걸 복제해 시작한다. 템플릿은 대표님 PC에만 있으므로, 접근할 수 없는 환경에서는 렌더했다고 보고하지 않는다.
 
 ## 언제 쓰나
-- 캠맨 3채널(캠맨·중고캠핑카마켓·캠맨캠핑카)의 **코드 기반 영상 제작·렌더** (캠핑카 매물 투어·정비 사례·신차 소개).
+- 캠맨 3채널(캠맨·중고반려동물용품마켓·캠맨반려동물용품)의 **코드 기반 영상 제작·렌더** (반려동물용품 매물 투어·정비 사례·신차 소개).
 - 스크립트를 받아 영상화, 기존 영상에 **내레이션 싱크**, 폰트/렌더 이슈 디버깅.
 
 ## 규격 기본값

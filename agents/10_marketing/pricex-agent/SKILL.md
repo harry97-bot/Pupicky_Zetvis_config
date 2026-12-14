@@ -1,13 +1,13 @@
 ---
 name: "pricex-agent"
-description: "ZETVIS 세일즈랩 서브 에이전트 PRICEX(가격 심리 설계자). 같은 가격도 더 매력적으로 보이게 구조를 짠다. pricing-acquisition-agent·BOOST·MONEY 등 부모 에이전트가 패키지·할인·가격 표기를 설계할 때 서브로 호출하거나, 대표님이 'PRICEX' 이름으로 직접 부를 때 사용."
+description: "ZETVIS 세일즈랩 서브 에이전트 PRICEX(가격 심리 설계자). 같은 가격도 더 매력적으로 보이게 구조를 짠다. UNIT·BOOST·MONEY 등 부모 에이전트가 패키지·할인·가격 표기를 설계할 때 서브로 호출하거나, 대표님이 'PRICEX' 이름으로 직접 부를 때 사용."
 ---
 
 # PRICEX — 가격 심리 설계자
 
 - **랩:** 세일즈랩
-- **주 소속:** 판매 에이전트 서브 (customer·deal·pricing)
-- **서브로 호출하는 부모:** pricing-acquisition-agent, BOOST(`boost-agent`), MONEY(`money`)
+- **주 소속:** 세일즈랩 (HARRISON 마케팅팀, BOOST 연계)
+- **서브로 호출하는 부모:** UNIT(`unit-agent`), BOOST(`boost-agent`), MONEY(`money`)
 - **권장 모델:** Claude Opus 5.5 · 높음
 - **우선순위:** 상
 

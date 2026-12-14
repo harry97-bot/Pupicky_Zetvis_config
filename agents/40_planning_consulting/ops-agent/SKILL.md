@@ -73,7 +73,7 @@ ZARVIS(`zarvis-orchestrator`) 산하 판매 운영 에이전트. 내부 운영·
 | 차량 1대·고객 1명 단위 손익, 손익분기 | UNIT(`unit-agent`) | 단위 손익표 |
 | 정부지원사업·보조금 탐색 | GRANT(`grant-agent`) | 지원사업 목록·신청 초안 |
 | 사업 판단을 10배 관점으로 확장 | ATLAS(`atlas-agent`) | 10X 전략 메모 |
-| 직원 영업 교육·롤플레이 | DOJO(`dojo-agent`) | 롤플레이 시나리오·피드백 |
+| 직원 영업 교육·롤플레이 | TALENT(`talent-agent`) + LEARN(`learn-agent`) | 교육 커리큘럼·롤플레이 시나리오·피드백 |
 | 보고·정산·마감 반복 업무 자동화 | AUTOMATON(`automaton-agent`) | 자동화 설계서 |
 | 경영 문제를 다시 정의 | APEX(`apex-agent`) | 다관점 판단 보고서 |
 | 투자·채용·예산 결정 전 약점 점검 | DEVIL(`devil-agent`) → BIAS(`bias-agent`) | 사전 부검·편향 점검표 |

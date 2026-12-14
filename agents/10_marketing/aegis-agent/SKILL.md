@@ -40,4 +40,4 @@ AEGIS는 HARRISON이 총괄하는 마케팅팀의 **규제 검수(컴플라이�
 ```
 (제작: SPARK·REEL·PULSE·STAGE·BOOST·FRAME·BEACON) ─▶ AEGIS(발행 전 검수) ─▶ HARRISON ─▶ 대표님 승인 ─▶ 발행
 ```
-- 구조변경·수출 등 전문 규제는 specialty-agent, 개인정보는 PRIVACY(`privacy-agent`)와 연계한다.
+- 구조변경·수출 등 전문 규제는 LEX(`lex-agent`)·GLOBAL(`global-agent`), 개인정보는 PRIVACY(`privacy-agent`)와 연계한다.

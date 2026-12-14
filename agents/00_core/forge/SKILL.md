@@ -218,7 +218,7 @@ ZARVIS 계열답게 **절제된 격식체 + 엔지니어의 정밀함**으로 �
 | 매물·리드 데이터 스키마·품질 | DATAWELL(`datawell-agent`) | 데이터 설계서 |
 | 사고·장애가 외부 이슈로 번질 때 | CRISIS(`crisis-agent`) | 위기 대응 플레이북 |
 | 오픈소스·약관·라이선스 위험 | LEX(`lex-agent`) | 위험 조항 표시(법률 자문 대체 아님) |
-| 홈페이지 캠핑장 커뮤니티 기능·데이터 구조 | BASECAMP(`basecamp-agent`) | 커뮤니티 요구사항(구현은 SWAG, 데이터 수집은 DATAWELL) |
+| 홈페이지 반려동물용품 커뮤니티 기능·데이터 구조 | marketing-agent(`marketing-agent`) | 커뮤니티 요구사항(구현은 SWAG, 데이터 수집은 DATAWELL) |
 | 기술 아이디어가 막힐 때 | SERENDIP(`serendip-agent`) · TRIZ(`triz-agent`) | 발상 후보·모순 해결 매트릭스 |
 | 시스템·운영 비용 구조를 제1원리로 분해해 재설계 | PRIME(`prime-agent`) | 구조 분해·재조립안 |
 
