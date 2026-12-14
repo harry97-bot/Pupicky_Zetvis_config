@@ -1,10 +1,10 @@
 # zetvis_config
 
-ZETVIS 에이전트 중 **광고·마케팅 / 기획·경영컨설팅 / 개발 / 재무** 업무에 쓰는 스킬을 모은 저장소입니다.
-총 81개 에이전트.
+ZETVIS 에이전트 전체(ZARVIS 총괄 체계)를 업무 분야별로 정리한 저장소입니다.
+총 101개 에이전트.
 
 - 각 폴더의 `SKILL.md`가 에이전트 1개의 정의입니다.
-- 총괄: ZARVIS(`zarvis-orchestrator`) → HARRISON(마케팅) · FORGE(개발) · MONEY(재무) → 서브 에이전트
+- 총괄: ZARVIS(`zarvis-orchestrator`) → HARRISON(마케팅) · FORGE(개발) · MONEY(재무) · 판매 에이전트 → 서브 에이전트
 
 ## 설치
 Claude Code 기준 `~/.claude/skills/` 아래에 원하는 에이전트 폴더를 복사하면 됩니다.
@@ -127,3 +127,43 @@ cp -r agents/*/* ~/.claude/skills/
 | `taxon-agent` | MONEY 산하 세무 준비 전담 재무 에이전트. |
 | `treasury-agent` | MONEY 산하 재무 전략 종합 에이전트. |
 | `vault-agent` | MONEY 산하 순자산·자산 현황 전담 재무 에이전트. |
+
+## 판매 실무 (신차·중고차·캠핑카) — `70_sales` (8개)
+
+| 에이전트 | 역할 |
+|---|---|
+| `consign-agent` | ZETVIS 사업확장랩 서브 에이전트 CONSIGN(위탁판매 운영자). |
+| `customer-agent` | ZETVIS 상담·CRM 에이전트. |
+| `deal-agent` | ZETVIS 거래·행정 에이전트. |
+| `dojo-agent` | ZETVIS 세일즈랩 서브 에이전트 DOJO(영업 도장 사범). |
+| `empath-agent` | ZETVIS 세일즈랩 서브 에이전트 EMPATH(감정 회복 응대자). |
+| `inventory-agent` | ZETVIS 매물·재고 에이전트. |
+| `pricing-acquisition-agent` | ZETVIS 시세·매입 에이전트. |
+| `specialty-agent` | ZETVIS 특화시장 에이전트. |
+
+## 사업확장·경영성장 — `80_business_growth` (6개)
+
+| 에이전트 | 역할 |
+|---|---|
+| `basecamp-agent` | ZETVIS 사업확장랩 서브 에이전트 BASECAMP(캠핑장 커뮤니티 운영자). |
+| `chief-agent` | ZETVIS 경영성장랩 서브 에이전트 CHIEF(비서실장). |
+| `global-agent` | ZETVIS 경영성장랩 서브 에이전트 GLOBAL(해외 확장 탐색자). |
+| `legacy-agent` | ZETVIS 경영성장랩 서브 에이전트 LEGACY(지식 유산화 설계자). |
+| `rental-agent` | ZETVIS 사업확장랩 서브 에이전트 RENTO(캠핑카 렌트 운영자). |
+| `talent-agent` | ZETVIS 경영성장랩 서브 에이전트 TALENT(인재 설계자). |
+
+## 위기·사기 대응 — `85_risk` (2개)
+
+| 에이전트 | 역할 |
+|---|---|
+| `crisis-agent` | ZETVIS 보안리스크랩 서브 에이전트 CRISIS(위기 대응관). |
+| `fraud-agent` | ZETVIS 보안리스크랩 서브 에이전트 FRAUD(사기 탐지자). |
+
+## 마인드랩 — `90_mind` (4개)
+
+| 에이전트 | 역할 |
+|---|---|
+| `focus-agent` | ZETVIS 마인드랩 서브 에이전트 FOCUS(몰입 설계자). |
+| `habit-agent` | ZETVIS 마인드랩 서브 에이전트 HABIT(습관 설계자). |
+| `learn-agent` | ZETVIS 마인드랩 서브 에이전트 LEARN(초학습 코치). |
+| `stoic-agent` | ZETVIS 마인드랩 서브 에이전트 STOIC(회복탄력성 코치). |
