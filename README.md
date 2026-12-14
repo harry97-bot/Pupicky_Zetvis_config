@@ -1,10 +1,10 @@
 # zetvis_config
 
-ZETVIS 에이전트 중 **광고·마케팅 / 기획·경영컨설팅 / 개발** 업무에 쓰는 스킬만 모은 저장소입니다.
-총 70개 에이전트.
+ZETVIS 에이전트 중 **광고·마케팅 / 기획·경영컨설팅 / 개발 / 재무** 업무에 쓰는 스킬을 모은 저장소입니다.
+총 81개 에이전트.
 
 - 각 폴더의 `SKILL.md`가 에이전트 1개의 정의입니다.
-- 총괄: ZARVIS(`zarvis-orchestrator`) → HARRISON(마케팅) · FORGE(개발) → 서브 에이전트
+- 총괄: ZARVIS(`zarvis-orchestrator`) → HARRISON(마케팅) · FORGE(개발) · MONEY(재무) → 서브 에이전트
 
 ## 설치
 Claude Code 기준 `~/.claude/skills/` 아래에 원하는 에이전트 폴더를 복사하면 됩니다.
@@ -111,3 +111,19 @@ cp -r agents/*/* ~/.claude/skills/
 | `tester-agent` | ZETVIS 개발자동화랩 서브 에이전트 TESTER(품질 검증관). |
 | `uxis-agent` | ZETVIS 개발자동화랩 서브 에이전트 UXIS(UX 설계자). |
 | `weaver-agent` | ZETVIS 개발자동화랩 서브 에이전트 WEAVER(연동 설계자). |
+
+## 재무 (MONEY 총괄) — `60_finance` (11개)
+
+| 에이전트 | 역할 |
+|---|---|
+| `budget-agent` | MONEY 산하 예산 설계 전담 재무 에이전트. |
+| `debtor-agent` | MONEY 산하 부채 관리 전담 재무 에이전트. |
+| `flow-agent` | MONEY 산하 현금흐름 전담 재무 에이전트. |
+| `growth-agent` | MONEY 산하 수익 전략 전담 재무 에이전트. |
+| `invest-agent` | MONEY 산하 투자 분석 보좌 에이전트. |
+| `ledger-agent` | MONEY 산하 장부·거래기록 전담 재무 에이전트. |
+| `money` | MONEY는 ZETVIS 4대축 중 재무·자산·현금흐름을 담당하는 재무 총괄 에이전트다. |
+| `shield-agent` | MONEY 산하 재무 방어·보험·비상금 전담 에이전트. |
+| `taxon-agent` | MONEY 산하 세무 준비 전담 재무 에이전트. |
+| `treasury-agent` | MONEY 산하 재무 전략 종합 에이전트. |
+| `vault-agent` | MONEY 산하 순자산·자산 현황 전담 재무 에이전트. |
