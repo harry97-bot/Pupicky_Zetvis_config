@@ -1,6 +1,6 @@
 ---
 name: "as-blog-photo-prep"
-description: "캠맨 AS 블로그 전체 파이프라인: 카톡 홍보방 정비 사진·설명 → 사진 폴더+원고.txt 정리 → SPARK 정보성_원고.txt 작성 → 네이버 블로그(camman_as_center) 입력·임시저장까지 할 때 사용."
+description: "Pupicky AS 블로그 전체 파이프라인: 카톡 홍보방 정비 사진·설명 → 사진 폴더+원고.txt 정리 → SPARK 정보성_원고.txt 작성 → 네이버 블로그(camman_as_center) 입력·임시저장까지 할 때 사용."
 ---
 
 # AS 블로그 파이프라인 (카톡 정비 보고 → 정보성 원고 → 네이버 블로그 임시저장)
@@ -128,7 +128,7 @@ if __name__ == "__main__": main()
 
 ## 2단계. 정보성 원고 작성 → SPARK에 배분
 
-`spark-agent`(SPARK)를 로드해 아래 지시서로 작성시킨다. 캠맨 표현 규칙은 marketing-agent 규칙을 따른다. 결과는 HARRISON 검토 형식으로 받는다.
+`spark-agent`(SPARK)를 로드해 아래 지시서로 작성시킨다. Pupicky 표현 규칙은 marketing-agent 규칙을 따른다. 결과는 HARRISON 검토 형식으로 받는다.
 
 ```text
 [HARRISON to SPARK] AS 블로그 정보성 원고 작성

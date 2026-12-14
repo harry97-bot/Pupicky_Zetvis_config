@@ -1,6 +1,6 @@
 ---
 name: "remotion-video"
-description: "FORGE의 Remotion(React/TypeScript 코드 기반) 유튜브 영상 제작 스킬. 스크립트 → 씬 스캐폴드 → 실사·카탈로그 사진 시네마틱 편집 → Pretendard 인라인 폰트 → ElevenLabs TTS 내레이션 싱크 → remotion render로 mp4를 뽑는 파이프라인. 캠맨 3채널(캠맨·중고반려동물용품마켓·캠맨반려동물용품) 코드 영상에 재사용. 영상 제작·렌더·내레이션 싱크·Remotion 요청 시 human-edit과 함께 로드."
+description: "FORGE의 Remotion(React/TypeScript 코드 기반) 유튜브 영상 제작 스킬. 스크립트 → 씬 스캐폴드 → 실사·카탈로그 사진 시네마틱 편집 → Pretendard 인라인 폰트 → ElevenLabs TTS 내레이션 싱크 → remotion render로 mp4를 뽑는 파이프라인. Pupicky 펫·웹 유튜브 코드 영상에 재사용. 영상 제작·렌더·내레이션 싱크·Remotion 요청 시 human-edit과 함께 로드."
 ---
 
 # Remotion 코드 기반 영상 제작 (FORGE)
@@ -8,11 +8,11 @@ description: "FORGE의 Remotion(React/TypeScript 코드 기반) 유튜브 영상
 React/TypeScript로 유튜브 영상을 코드로 렌더한다. 정지 슬라이드가 아니라 **시네마틱 편집 + 내레이션 싱크**가 목표다. 이 스킬은 절차·규칙만 담는다. 실코드 템플릿은 **`D:\grandeur-remotion`**(REMOTION_WORKLOG.md 동봉) — 항상 이걸 복제해 시작한다. 템플릿은 대표님 PC에만 있으므로, 접근할 수 없는 환경에서는 렌더했다고 보고하지 않는다.
 
 ## 언제 쓰나
-- 캠맨 3채널(캠맨·중고반려동물용품마켓·캠맨반려동물용품)의 **코드 기반 영상 제작·렌더** (반려동물용품 매물 투어·정비 사례·신차 소개).
+- Pupicky 펫·웹 유튜브의 **코드 기반 영상 제작·렌더** (펫: 상품 소개·사용법, 웹: 제작 사례 비포/애프터·견적 설명).
 - 스크립트를 받아 영상화, 기존 영상에 **내레이션 싱크**, 폰트/렌더 이슈 디버깅.
 
 ## 규격 기본값
-16:9 · 1920×1080 · 30fps · Pretendard. 브랜드 색은 `theme.ts`에서 지정(**캠맨 메인 노란색**, 템플릿 기본색은 쓰지 않는다). 세로 숏폼은 1080×1920. `human-edit` 스킬 병행 필수.
+16:9 · 1920×1080 · 30fps · Pretendard. 브랜드 색은 `theme.ts`에서 지정(**Pupicky 메인 노란색**, 템플릿 기본색은 쓰지 않는다). 세로 숏폼은 1080×1920. `human-edit` 스킬 병행 필수.
 
 ## 표준 절차
 1. **스크립트 재구성(SPARK):** 평면 → 리텐션 구조(오픈루프·자가진단·함정 회수). **팩트(가격/옵션/스펙)는 한 자도 변경 금지.** 씬 단위로 쪼개고 화면/자막 큐 부여.
