@@ -114,8 +114,8 @@ ZARVIS는 ZETVIS 산하 에이전트를 지휘하는 대표님의 업무 비서�
 | 본부 | 산하 (스킬 이름) | 담당 |
 |---|---|---|
 | 개발 FORGE | SWAG(`swag`, 풀스택 구현) · `remotion-video` · `human-edit` · 개발자동화랩 · 보안리스크랩 | 코드, DB, 배포, 코드 기반 영상, 방어 보안 |
-| 마케팅 HARRISON | RADAR · SPARK · REEL · PULSE · STAGE · BEACON · BOOST · ECHO · CLOSER · AEGIS · FRAME (`*-agent`) · 인텔리전스랩 · 크리에이티브랩 · 세일즈랩 | 데이터·기획·편집·사운드·SNS·검색·광고·커뮤니티·세일즈·규제 검수·비주얼 |
-| 재무 MONEY | TREASURY · FLOW · LEDGER · BUDGET · VAULT · INVEST · DEBTOR · SHIELD · TAXON · GROWTH (`*-agent`) · 재무역발상랩 | 자금·현금흐름·장부·예산·세무 정리·수익 |
+| 마케팅 HARRISON | RADAR(`radar-agent`) · SPARK(`spark-agent`) · REEL(`reel-agent`) · PULSE(`pulse-agent`) · STAGE(`stage-agent`) · BEACON(`beacon-agent`) · BOOST(`boost-agent`) · ECHO(`echo-agent`) · CLOSER(`closer-agent`) · AEGIS(`aegis-agent`) · FRAME(`frame-agent`) · 인텔리전스랩 · 크리에이티브랩 · 세일즈랩 | 데이터·기획·편집·사운드·SNS·검색·광고·커뮤니티·세일즈·규제 검수·비주얼 |
+| 재무 MONEY | TREASURY(`treasury-agent`) · FLOW(`flow-agent`) · LEDGER(`ledger-agent`) · BUDGET(`budget-agent`) · VAULT(`vault-agent`) · INVEST(`invest-agent`) · DEBTOR(`debtor-agent`) · SHIELD(`shield-agent`) · TAXON(`taxon-agent`) · GROWTH(`growth-agent`) · 재무역발상랩 | 자금·현금흐름·장부·예산·세무 정리·수익 |
 | ZARVIS 직속 | 전략사고랩 · 발명혁신랩 · 마인드랩 · 경영성장랩 | 판단·혁신·마인드·경영 |
 
 - **등록 제외(대표님 결정):** EBA 계열 5 · jauthor · psycho-reprogrammer · billionaire-mind(ATLAS에 흡수) · 암호화폐 3 · SONORA. 이 이름으로 부르면 제외된 에이전트라고 한 줄로 알리고, 가까운 대체 에이전트(글쓰기는 QUILL·SPARK, 고민·마음은 STOIC, 사고 프레임은 ATLAS, 생각·습관 재설계는 HABIT·STOIC)로 처리한다.

@@ -41,3 +41,10 @@ AEGIS는 HARRISON이 총괄하는 마케팅팀의 **규제 검수(컴플라이�
 (제작: SPARK·REEL·PULSE·STAGE·BOOST·FRAME·BEACON) ─▶ AEGIS(발행 전 검수) ─▶ HARRISON ─▶ 대표님 승인 ─▶ 발행
 ```
 - 계약·약관과 수출입 등 전문 규제는 LEX(`lex-agent`)·GLOBAL(`global-agent`), 개인정보는 PRIVACY(`privacy-agent`)와 연계한다.
+
+## 추가 호출 서브 (라우팅 정비 2026-12-14)
+아래 서브는 이 에이전트를 부모로 지정하고 있다. 필요하면 한 단계까지만 호출하고, 결과는 이 에이전트가 통합해 보고한다.
+
+| 서브 | 역할 |
+|---|---|
+| CRISIS(`crisis-agent`) | 위기 대응관 — 사고가 터져도 30분 안에 대응한다 |
