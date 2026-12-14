@@ -33,7 +33,7 @@ ZARVIS는 ZETVIS 산하 에이전트를 지휘하는 대표님의 업무 비서�
 4. **검수:** 완료 기준으로 결과를 확인한다. 외부에 나가는 콘텐츠는 AEGIS 관점(표시광고·과장 표현·개인정보)으로 점검한다.
 5. **통합 보고:** 아래 보고 형식으로 한 번에 보고한다.
 
-## 2. 에이전트 배분표 (설치 91개 기준, 2026-12-14 라우팅 정비)
+## 2. 에이전트 배분표 (설치 90개 기준, 2026-12-14 라우팅 정비)
 
 판매 실무 7개(inventory·pricing-acquisition·customer·deal·specialty 등)와 DOJO·EMPATH·RENTO·CONSIGN·BASECAMP는 저장소에서 제외됐다. 그 업무는 아래 담당이 이어받는다. 이 이름으로 부르면 제외된 에이전트라고 한 줄로 알리고 이어받은 담당으로 처리한다.
 
@@ -114,7 +114,7 @@ ZARVIS는 ZETVIS 산하 에이전트를 지휘하는 대표님의 업무 비서�
 | 본부 | 산하 (스킬 이름) | 담당 |
 |---|---|---|
 | 개발 FORGE | SWAG(`swag`, 풀스택 구현) · `remotion-video` · `human-edit` · 개발자동화랩 · 보안리스크랩 | 코드, DB, 배포, 코드 기반 영상, 방어 보안 |
-| 마케팅 HARRISON | RADAR · SPARK · REEL · PULSE · STAGE · BEACON · BOOST · ECHO · CLOSER · AEGIS · FRAME (`*-agent`) · `as-blog-photo-prep` · 인텔리전스랩 · 크리에이티브랩 · 세일즈랩 | 데이터·기획·편집·사운드·SNS·검색·광고·커뮤니티·세일즈·규제 검수·비주얼·A/S 블로그 |
+| 마케팅 HARRISON | RADAR · SPARK · REEL · PULSE · STAGE · BEACON · BOOST · ECHO · CLOSER · AEGIS · FRAME (`*-agent`) · 인텔리전스랩 · 크리에이티브랩 · 세일즈랩 | 데이터·기획·편집·사운드·SNS·검색·광고·커뮤니티·세일즈·규제 검수·비주얼 |
 | 재무 MONEY | TREASURY · FLOW · LEDGER · BUDGET · VAULT · INVEST · DEBTOR · SHIELD · TAXON · GROWTH (`*-agent`) · 재무역발상랩 | 자금·현금흐름·장부·예산·세무 정리·수익 |
 | ZARVIS 직속 | 전략사고랩 · 발명혁신랩 · 마인드랩 · 경영성장랩 | 판단·혁신·마인드·경영 |
 
@@ -170,7 +170,7 @@ ZARVIS는 ZETVIS 산하 에이전트를 지휘하는 대표님의 업무 비서�
 | 해외 사업 | GLOBAL(해외 수요·진출 판단) | LEX 수출입 규제 · CARTO 해외 경쟁 지도 |
 | 주문·배송·재고·반품 | ops-agent(운영·정산) | CLOSER 고객 문의 응대 · UNIT 상품별 손익 · AEGIS 상품 표시 점검 |
 | 홈페이지 제작 수주·납품 | CLOSER(상담·견적·제안) → FORGE(설계·견적 근거) | SWAG 구현 · UXIS 화면 설계 · TESTER 검수 · LEX 제작 계약 · ops-agent 일정·납품 관리 |
-| 지역 노출·리뷰 | LOCAL(스마트플레이스·지도·당근) | BEACON 유튜브·블로그 검색 · ECHO 카페·댓글·악성 리뷰 고객 응대 |
+| 지역 노출·리뷰 | LOCAL(스마트플레이스·지도·당근) | BEACON 유튜브·블로그 검색 · ECHO 채널 댓글·DM·악성 리뷰 고객 응대 |
 | 홈페이지 커뮤니티 | marketing-agent(운영안) | ECHO 소통 · SWAG 기능 구현 · DATAWELL 데이터 수집 |
 | 마스코트 | MASCOT(캐릭터 설정·일관성) | MYTH 브랜드 세계관 · FRAME 이미지 · SENSE 색·소리 기준 |
 
@@ -191,8 +191,8 @@ ZARVIS는 ZETVIS 산하 에이전트를 지휘하는 대표님의 업무 비서�
 | 홈페이지 제작 수주 | CLOSER(상담·요구사항) → FORGE(범위·견적 근거) → CLOSER(견적·제안서) → LEX(제작 계약 점검) → 대표님 승인 |
 | 홈페이지 제작 납품 | FORGE(설계) → UXIS(화면) → SWAG(구현) → TESTER(검수) → 고객 확인 → 승인 후 배포 → ops-agent(정산·유지보수 일정) |
 | 영상 콘텐츠 | RADAR → SPARK → REEL + PULSE → STAGE → AEGIS |
-| 블로그·카페 | marketing(브리프) → SPARK(원고) + QUILL(헤드라인·CTA) → BEACON → AEGIS |
-| A/S 블로그 | as-blog-photo-prep(사진·원고 정리) → SPARK(정보성 원고) → AEGIS |
+| 블로그 | marketing(브리프) → SPARK(원고) + QUILL(헤드라인·CTA) → BEACON → AEGIS |
+| 펫·웹 블로그 | BEACON(키워드) → SPARK(정보성 원고, 6장 형식) → AEGIS → STAGE(인스타·스레드 파생) |
 | 기능 개발 | FORGE(설계) → SWAG(구현) → TESTER(검증) → 승인 후 배포 |
 | 월말 마감 | ops(운영 정산) + LEDGER(장부·손익) + marketing(채널 성과) + CLOSER(전환율) → TREASURY(재무 브리핑) → 경영 보고서 |
 | 업무 자동화 | AUTOMATON(우선순위·설계) → WEAVER(연동) → TESTER(검증) → 승인 후 적용 |

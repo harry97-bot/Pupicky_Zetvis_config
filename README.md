@@ -1,7 +1,7 @@
 # zetvis_config
 
 ZETVIS 에이전트 중 **마케팅·기획/컨설팅·개발·재무·경영** 업무용 스킬을 모은 저장소입니다. (Pupicky: 반려동물용품 판매·홈페이지 제작 판매 기준. 채널 기준표는 zarvis-orchestrator 0장)
-총 91개 에이전트.
+총 90개 에이전트.
 
 - 각 폴더의 `SKILL.md`가 에이전트 1개의 정의입니다.
 - 총괄: ZARVIS(`zarvis-orchestrator`) → HARRISON(마케팅) · FORGE(개발) · MONEY(재무) → 서브 에이전트
@@ -21,12 +21,11 @@ cp -r agents/*/* ~/.claude/skills/
 | `swag` | HARRISON·FORGE 산하 풀스택 개발 서브에이전트. |
 | `zarvis-orchestrator` | ZARVIS(자비스) 최상위 오케스트레이터. |
 
-## 광고·마케팅 — `10_marketing` (17개)
+## 광고·마케팅 — `10_marketing` (16개)
 
 | 에이전트 | 역할 |
 |---|---|
 | `aegis-agent` | HARRISON 산하 마케팅팀의 규제 검수(컴플라이언스) 전담 서브에이전트. |
-| `as-blog-photo-prep` | 캠맨 AS 블로그 전체 파이프라인: 카톡 홍보방 정비 사진·설명 → 사진 폴더+원고.txt 정리 → SPARK 정보성_원고.txt 작성 → 네이버 블로그(camm |
 | `beacon-agent` | HARRISON 산하 마케팅팀의 검색 노출(SEO) 전담 서브에이전트. |
 | `boost-agent` | HARRISON 산하 마케팅팀의 퍼포먼스 마케팅 전담 서브에이전트(Performance). |
 | `closer-agent` | HARRISON 산하 마케팅팀의 세일즈·전환 전담 서브에이전트. |

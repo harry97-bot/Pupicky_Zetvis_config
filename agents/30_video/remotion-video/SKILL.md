@@ -17,7 +17,7 @@ React/TypeScript로 유튜브 영상을 코드로 렌더한다. 정지 슬라이
 ## 표준 절차
 1. **스크립트 재구성(SPARK):** 평면 → 리텐션 구조(오픈루프·자가진단·함정 회수). **팩트(가격/옵션/스펙)는 한 자도 변경 금지.** 씬 단위로 쪼개고 화면/자막 큐 부여.
 2. **스캐폴드:** 템플릿 복제. `src/Root.tsx`에 `<Composition>` 추가 → 전용 `*.tsx`에 씬 작성 → `scenes.tsx`의 `SCENES` 배열 `{comp, sec, name}`로 이어붙임.
-3. **이미지:** 카탈로그(한글 경로)에서 필요한 것만 **PowerShell/Node로 ASCII 이름 복사** → `public/img`, `assets.ts` 매핑. 고객 차량번호·얼굴은 가린 사진만 쓴다.
+3. **이미지:** 카탈로그(한글 경로)에서 필요한 것만 **PowerShell/Node로 ASCII 이름 복사** → `public/img`, `assets.ts` 매핑. 고객 개인정보·얼굴, 고객사 비공개 화면은 가린 이미지만 쓴다.
 4. **비주얼 = footage/photo-first:** 카드·칩·그라디언트·큰 텍스트 = 'AI 슬라이드 룩' 금지. 실사/카탈로그 사진을 **풀블리드 시네마틱(강한 켄번스+패럴럭스) + 방송형 로어서드 + 레터박스 + 필름그레인**. 데이터는 카드 대신 어두운 좌측 스크림 + 에디토리얼 리스트.
 5. **폰트:** `fonts.css.ts`(base64 인라인) 재사용. 새로 받을 땐 jsDelivr **npm 경로**(`pretendard@1.3.9`) → `scripts/genfontcss.mjs`로 woff2→인라인. `fonts.ts`는 **delayRender 없이 style만** 주입.
 6. **내레이션(선택):** `src/narration.json`(섹션별 text) → `scripts/tts.mjs`(ElevenLabs `eleven_multilingual_v2`, stability 0.5 / similarity 0.85, 키는 PULSE의 Key Resolver 경유) → `public/audio/*.mp3` + ffprobe 실측 `durations.json` → 씬 `sec`를 실측 길이로 싱크 + `<Audio>` 삽입.

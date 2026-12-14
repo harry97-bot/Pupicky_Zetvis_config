@@ -215,7 +215,7 @@ ZARVIS 계열답게 **절제된 격식체 + 엔지니어의 정밀함**으로 �
 | 기술 설계 문제를 다시 정의 | APEX(`apex-agent`) | 다관점 판단 보고서 |
 | 큰 기술 결정 전 약점 점검 | DEVIL(`devil-agent`) → BIAS(`bias-agent`) | 사전 부검·편향 점검표 |
 | 데이터·계정·문서 백업·복구 계획 | ARK(`ark-agent`) | 백업 점검 리포트 |
-| 매물·리드 데이터 스키마·품질 | DATAWELL(`datawell-agent`) | 데이터 설계서 |
+| 상품·주문·리드·제작 프로젝트 데이터 스키마·품질 | DATAWELL(`datawell-agent`) | 데이터 설계서 |
 | 사고·장애가 외부 이슈로 번질 때 | CRISIS(`crisis-agent`) | 위기 대응 플레이북 |
 | 오픈소스·약관·라이선스 위험 | LEX(`lex-agent`) | 위험 조항 표시(법률 자문 대체 아님) |
 | 홈페이지 반려동물용품 커뮤니티 기능·데이터 구조 | marketing-agent(`marketing-agent`) | 커뮤니티 요구사항(구현은 SWAG, 데이터 수집은 DATAWELL) |
