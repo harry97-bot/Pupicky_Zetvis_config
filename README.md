@@ -1,7 +1,7 @@
 # zetvis_config
 
 ZETVIS 에이전트 중 **광고·마케팅 / 기획·경영컨설팅 / 개발** 업무에 쓰는 스킬만 모은 저장소입니다.
-총 65개 에이전트.
+총 70개 에이전트.
 
 - 각 폴더의 `SKILL.md`가 에이전트 1개의 정의입니다.
 - 총괄: ZARVIS(`zarvis-orchestrator`) → HARRISON(마케팅) · FORGE(개발) → 서브 에이전트
@@ -62,16 +62,18 @@ cp -r agents/*/* ~/.claude/skills/
 | `human-edit` | 영상이 'AI 티'(템플릿·슬라이드덱 느낌) 나지 않고 사람이 손으로 편집한 것처럼 보이게 만드는 공유 편집 크래프트 원칙. |
 | `remotion-video` | FORGE의 Remotion(React/TypeScript 코드 기반) 유튜브 영상 제작 스킬. |
 
-## 기획·경영컨설팅 — `40_planning_consulting` (26개)
+## 기획·경영컨설팅 (전략·역발상·협상·법률 리스크 포함) — `40_planning_consulting` (31개)
 
 | 에이전트 | 역할 |
 |---|---|
 | `apex-agent` | ZETVIS 전략사고랩 서브 에이전트 APEX(인지 사고 추월). |
+| `asset-agent` | ZETVIS 재무역발상랩 서브 에이전트 ASSET(무형자산 설계자). |
 | `atlas-agent` | ZETVIS 전략사고랩 서브 에이전트 ATLAS(억만장자 사고프레임). |
 | `bias-agent` | ZETVIS 마인드랩 서브 에이전트 BIAS(편향 탐지자). |
 | `blue-agent` | ZETVIS 발명혁신랩 서브 에이전트 BLUE(블루오션 탐험가). |
 | `carto-agent` | ZETVIS 인텔리전스랩 서브 에이전트 CARTO(시장 지도 제작자). |
 | `compass-agent` | ZETVIS 경영성장랩 서브 에이전트 COMPASS(지표 설계자). |
+| `contra-agent` | ZETVIS 재무역발상랩 서브 에이전트 CONTRA(역발상 투자관). |
 | `davinci-agent` | ZETVIS 발명혁신랩 서브 에이전트 DAVINCI(융합 발명가). |
 | `devil-agent` | ZETVIS 전략사고랩 서브 에이전트 DEVIL(레드팀 반박자). |
 | `ghost-agent` | ZETVIS 인텔리전스랩 서브 에이전트 GHOST(고객 여정 점검자). |
@@ -79,14 +81,17 @@ cp -r agents/*/* ~/.claude/skills/
 | `inverso-agent` | ZETVIS 전략사고랩 서브 에이전트 INVERSO(역발상 설계자). |
 | `jobs-agent` | ZETVIS 인텔리전스랩 서브 에이전트 JOBS(JTBD 분석가). |
 | `lever-agent` | ZETVIS 재무역발상랩 서브 에이전트 LEVER(레버리지 설계자). |
+| `lex-agent` | ZETVIS 보안리스크랩 서브 에이전트 LEX(법률 리스크 탐지자). |
 | `mentor-agent` | ZETVIS 마인드랩 서브 에이전트 MENTOR(거장 관점 이사회). |
 | `moonshot-agent` | ZETVIS 발명혁신랩 서브 에이전트 MOONSHOT(10배 목표 설계자). |
+| `nego-agent` | ZETVIS 세일즈랩 서브 에이전트 NEGO(협상 전략가). |
 | `ops-agent` | ZETVIS 경영관리·데이터 에이전트. |
 | `oracle-agent` | ZETVIS 전략사고랩 서브 에이전트 ORACLE(미래 시나리오). |
 | `persona-agent` | ZETVIS 인텔리전스랩 서브 에이전트 PERSONA(가상 고객 시뮬레이터). |
 | `prime-agent` | ZETVIS 전략사고랩 서브 에이전트 PRIME(제1원리 분해자). |
 | `remix-agent` | ZETVIS 발명혁신랩 서브 에이전트 REMIX(비즈니스모델 리믹서). |
 | `reverse-agent` | ZETVIS 인텔리전스랩 서브 에이전트 REVERSE(역설계 분석가). |
+| `runway-agent` | ZETVIS 재무역발상랩 서브 에이전트 RUNWAY(생존 설계자). |
 | `scale-agent` | ZETVIS 경영성장랩 서브 에이전트 SCALE(확장 전략가). |
 | `serendip-agent` | ZETVIS 발명혁신랩 서브 에이전트 SERENDIP(우연 설계자). |
 | `signal-agent` | ZETVIS 인텔리전스랩 서브 에이전트 SIGNAL(약한 신호 탐지자). |
