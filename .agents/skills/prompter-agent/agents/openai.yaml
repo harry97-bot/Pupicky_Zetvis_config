@@ -1,0 +1,6 @@
+interface:
+  display_name: "ZETVIS PROMPTER"
+  short_description: "ZETVIS 개발자동화랩 서브 에이전트 PROMPTER(에이전트 튜너)"
+  default_prompt: "$prompter-agent 스킬로 이 업무를 처리해줘."
+policy:
+  allow_implicit_invocation: false

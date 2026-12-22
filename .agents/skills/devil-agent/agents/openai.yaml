@@ -1,0 +1,6 @@
+interface:
+  display_name: "ZETVIS DEVIL"
+  short_description: "ZETVIS 전략사고랩 서브 에이전트 DEVIL(레드팀 반박자)"
+  default_prompt: "$devil-agent 스킬로 이 업무를 처리해줘."
+policy:
+  allow_implicit_invocation: false

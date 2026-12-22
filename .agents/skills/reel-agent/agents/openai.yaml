@@ -1,0 +1,6 @@
+interface:
+  display_name: "ZETVIS REEL"
+  short_description: "HARRISON 산하 마케팅팀의 영상 편집·패키징 전담 서브에이전트(Edit & Package)"
+  default_prompt: "$reel-agent 스킬로 이 업무를 처리해줘."
+policy:
+  allow_implicit_invocation: false

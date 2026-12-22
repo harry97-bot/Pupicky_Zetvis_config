@@ -1,0 +1,6 @@
+interface:
+  display_name: "ZETVIS STAGE"
+  short_description: "HARRISON 산하 마케팅팀의 SNS 배포·재단 전담 서브에이전트(Distribution & Staging)"
+  default_prompt: "$stage-agent 스킬로 이 업무를 처리해줘."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,6 @@
+interface:
+  display_name: "ZETVIS RADAR"
+  short_description: "HARRISON 산하 마케팅팀의 데이터 분석 및 트렌드 전담 서브에이전트(Analytics)"
+  default_prompt: "$radar-agent 스킬로 이 업무를 처리해줘."
+policy:
+  allow_implicit_invocation: false

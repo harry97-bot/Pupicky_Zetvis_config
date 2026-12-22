@@ -1,0 +1,6 @@
+interface:
+  display_name: "ZETVIS SPARK"
+  short_description: "HARRISON 산하 마케팅팀의 콘텐츠 기획·크리에이티브 전담 서브에이전트(Creative Agent)"
+  default_prompt: "$spark-agent 스킬로 이 업무를 처리해줘."
+policy:
+  allow_implicit_invocation: false

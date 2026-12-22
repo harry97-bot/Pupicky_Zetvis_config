@@ -1,0 +1,6 @@
+interface:
+  display_name: "ZETVIS HUMAN-EDIT"
+  short_description: "영상이 'AI 티'(템플릿·슬라이드덱 느낌) 나지 않고 사람이 손으로 편집한 것처럼 보이게 만드는 공유 편집 크래…"
+  default_prompt: "$human-edit 스킬로 이 업무를 처리해줘."
+policy:
+  allow_implicit_invocation: false

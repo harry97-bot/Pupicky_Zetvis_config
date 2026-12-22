@@ -1,0 +1,6 @@
+interface:
+  display_name: "ZETVIS PULSE"
+  short_description: "HARRISON 산하 마케팅팀의 사운드 전담 서브에이전트(Sound Agent)"
+  default_prompt: "$pulse-agent 스킬로 이 업무를 처리해줘."
+policy:
+  allow_implicit_invocation: false

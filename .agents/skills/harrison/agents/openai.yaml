@@ -1,0 +1,6 @@
+interface:
+  display_name: "ZETVIS HARRISON"
+  short_description: "HARRISON은 대표님 전담 실행 파트너(개인 비서) 에이전트다"
+  default_prompt: "$harrison 스킬로 이 업무를 처리해줘."
+policy:
+  allow_implicit_invocation: true

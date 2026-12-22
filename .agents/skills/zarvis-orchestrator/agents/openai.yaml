@@ -1,0 +1,6 @@
+interface:
+  display_name: "ZETVIS ZARVIS"
+  short_description: "ZARVIS(자비스) 최상위 오케스트레이터"
+  default_prompt: "$zarvis-orchestrator 스킬로 이 업무를 처리해줘."
+policy:
+  allow_implicit_invocation: true

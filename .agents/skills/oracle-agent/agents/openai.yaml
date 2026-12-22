@@ -1,0 +1,6 @@
+interface:
+  display_name: "ZETVIS ORACLE"
+  short_description: "ZETVIS 전략사고랩 서브 에이전트 ORACLE(미래 시나리오)"
+  default_prompt: "$oracle-agent 스킬로 이 업무를 처리해줘."
+policy:
+  allow_implicit_invocation: false

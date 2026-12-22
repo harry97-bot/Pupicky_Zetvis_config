@@ -1,0 +1,6 @@
+interface:
+  display_name: "ZETVIS REMOTION-VIDEO"
+  short_description: "FORGE의 Remotion(React/TypeScript 코드 기반) 유튜브 영상 제작 스킬"
+  default_prompt: "$remotion-video 스킬로 이 업무를 처리해줘."
+policy:
+  allow_implicit_invocation: false

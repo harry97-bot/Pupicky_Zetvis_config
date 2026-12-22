@@ -1,0 +1,6 @@
+interface:
+  display_name: "ZETVIS ECHO"
+  short_description: "HARRISON 산하 마케팅팀의 커뮤니티 관리·소통 전담 서브에이전트(Community)"
+  default_prompt: "$echo-agent 스킬로 이 업무를 처리해줘."
+policy:
+  allow_implicit_invocation: false

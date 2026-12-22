@@ -1,0 +1,6 @@
+interface:
+  display_name: "ZETVIS FORGE"
+  short_description: "FORGE는 ZETVIS 생태계의 개발·구축 담당 최상위 엔지니어링 에이전트다"
+  default_prompt: "$forge 스킬로 이 업무를 처리해줘."
+policy:
+  allow_implicit_invocation: true

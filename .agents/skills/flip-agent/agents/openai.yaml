@@ -1,0 +1,6 @@
+interface:
+  display_name: "ZETVIS FLIP"
+  short_description: "ZETVIS 크리에이티브랩 서브 에이전트 FLIP(반전 훅 메이커)"
+  default_prompt: "$flip-agent 스킬로 이 업무를 처리해줘."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,1001 @@
+번호,사업,분야,업무,주 담당,보조
+0001,반려동물용품 판매,상품 소싱·매입,건식 사료 공급처 후보 발굴·비교표 작성,ops-agent,carto-agent
+0002,반려동물용품 판매,상품 소싱·매입,건식 사료 샘플 입수 후 품질·사용성 평가,ops-agent,persona-agent
+0003,반려동물용품 판매,상품 소싱·매입,건식 사료 매입 단가·MOQ·결제조건 협상 준비,nego-agent,unit-agent
+0004,반려동물용품 판매,상품 소싱·매입,건식 사료 시즌별 발주량·안전재고 산정,ops-agent,flow-agent
+0005,반려동물용품 판매,상품 소싱·매입,습식·화식 사료 공급처 후보 발굴·비교표 작성,ops-agent,carto-agent
+0006,반려동물용품 판매,상품 소싱·매입,습식·화식 사료 샘플 입수 후 품질·사용성 평가,ops-agent,persona-agent
+0007,반려동물용품 판매,상품 소싱·매입,습식·화식 사료 매입 단가·MOQ·결제조건 협상 준비,nego-agent,unit-agent
+0008,반려동물용품 판매,상품 소싱·매입,습식·화식 사료 시즌별 발주량·안전재고 산정,ops-agent,flow-agent
+0009,반려동물용품 판매,상품 소싱·매입,간식·트릿 공급처 후보 발굴·비교표 작성,ops-agent,carto-agent
+0010,반려동물용품 판매,상품 소싱·매입,간식·트릿 샘플 입수 후 품질·사용성 평가,ops-agent,persona-agent
+0011,반려동물용품 판매,상품 소싱·매입,간식·트릿 매입 단가·MOQ·결제조건 협상 준비,nego-agent,unit-agent
+0012,반려동물용품 판매,상품 소싱·매입,간식·트릿 시즌별 발주량·안전재고 산정,ops-agent,flow-agent
+0013,반려동물용품 판매,상품 소싱·매입,영양제 공급처 후보 발굴·비교표 작성,ops-agent,carto-agent
+0014,반려동물용품 판매,상품 소싱·매입,영양제 샘플 입수 후 품질·사용성 평가,ops-agent,persona-agent
+0015,반려동물용품 판매,상품 소싱·매입,영양제 매입 단가·MOQ·결제조건 협상 준비,nego-agent,unit-agent
+0016,반려동물용품 판매,상품 소싱·매입,영양제 시즌별 발주량·안전재고 산정,ops-agent,flow-agent
+0017,반려동물용품 판매,상품 소싱·매입,배변패드·배변용품 공급처 후보 발굴·비교표 작성,ops-agent,carto-agent
+0018,반려동물용품 판매,상품 소싱·매입,배변패드·배변용품 샘플 입수 후 품질·사용성 평가,ops-agent,persona-agent
+0019,반려동물용품 판매,상품 소싱·매입,배변패드·배변용품 매입 단가·MOQ·결제조건 협상 준비,nego-agent,unit-agent
+0020,반려동물용품 판매,상품 소싱·매입,배변패드·배변용품 시즌별 발주량·안전재고 산정,ops-agent,flow-agent
+0021,반려동물용품 판매,상품 소싱·매입,고양이 모래 공급처 후보 발굴·비교표 작성,ops-agent,carto-agent
+0022,반려동물용품 판매,상품 소싱·매입,고양이 모래 샘플 입수 후 품질·사용성 평가,ops-agent,persona-agent
+0023,반려동물용품 판매,상품 소싱·매입,고양이 모래 매입 단가·MOQ·결제조건 협상 준비,nego-agent,unit-agent
+0024,반려동물용품 판매,상품 소싱·매입,고양이 모래 시즌별 발주량·안전재고 산정,ops-agent,flow-agent
+0025,반려동물용품 판매,상품 소싱·매입,장난감 공급처 후보 발굴·비교표 작성,ops-agent,carto-agent
+0026,반려동물용품 판매,상품 소싱·매입,장난감 샘플 입수 후 품질·사용성 평가,ops-agent,persona-agent
+0027,반려동물용품 판매,상품 소싱·매입,장난감 매입 단가·MOQ·결제조건 협상 준비,nego-agent,unit-agent
+0028,반려동물용품 판매,상품 소싱·매입,장난감 시즌별 발주량·안전재고 산정,ops-agent,flow-agent
+0029,반려동물용품 판매,상품 소싱·매입,의류·액세서리 공급처 후보 발굴·비교표 작성,ops-agent,carto-agent
+0030,반려동물용품 판매,상품 소싱·매입,의류·액세서리 샘플 입수 후 품질·사용성 평가,ops-agent,persona-agent
+0031,반려동물용품 판매,상품 소싱·매입,의류·액세서리 매입 단가·MOQ·결제조건 협상 준비,nego-agent,unit-agent
+0032,반려동물용품 판매,상품 소싱·매입,의류·액세서리 시즌별 발주량·안전재고 산정,ops-agent,flow-agent
+0033,반려동물용품 판매,상품 소싱·매입,하네스·리드줄·목줄 공급처 후보 발굴·비교표 작성,ops-agent,carto-agent
+0034,반려동물용품 판매,상품 소싱·매입,하네스·리드줄·목줄 샘플 입수 후 품질·사용성 평가,ops-agent,persona-agent
+0035,반려동물용품 판매,상품 소싱·매입,하네스·리드줄·목줄 매입 단가·MOQ·결제조건 협상 준비,nego-agent,unit-agent
+0036,반려동물용품 판매,상품 소싱·매입,하네스·리드줄·목줄 시즌별 발주량·안전재고 산정,ops-agent,flow-agent
+0037,반려동물용품 판매,상품 소싱·매입,이동장·카시트·유모차 공급처 후보 발굴·비교표 작성,ops-agent,carto-agent
+0038,반려동물용품 판매,상품 소싱·매입,이동장·카시트·유모차 샘플 입수 후 품질·사용성 평가,ops-agent,persona-agent
+0039,반려동물용품 판매,상품 소싱·매입,이동장·카시트·유모차 매입 단가·MOQ·결제조건 협상 준비,nego-agent,unit-agent
+0040,반려동물용품 판매,상품 소싱·매입,이동장·카시트·유모차 시즌별 발주량·안전재고 산정,ops-agent,flow-agent
+0041,반려동물용품 판매,상품 소싱·매입,미용·목욕용품 공급처 후보 발굴·비교표 작성,ops-agent,carto-agent
+0042,반려동물용품 판매,상품 소싱·매입,미용·목욕용품 샘플 입수 후 품질·사용성 평가,ops-agent,persona-agent
+0043,반려동물용품 판매,상품 소싱·매입,미용·목욕용품 매입 단가·MOQ·결제조건 협상 준비,nego-agent,unit-agent
+0044,반려동물용품 판매,상품 소싱·매입,미용·목욕용품 시즌별 발주량·안전재고 산정,ops-agent,flow-agent
+0045,반려동물용품 판매,상품 소싱·매입,탈취·위생용품 공급처 후보 발굴·비교표 작성,ops-agent,carto-agent
+0046,반려동물용품 판매,상품 소싱·매입,탈취·위생용품 샘플 입수 후 품질·사용성 평가,ops-agent,persona-agent
+0047,반려동물용품 판매,상품 소싱·매입,탈취·위생용품 매입 단가·MOQ·결제조건 협상 준비,nego-agent,unit-agent
+0048,반려동물용품 판매,상품 소싱·매입,탈취·위생용품 시즌별 발주량·안전재고 산정,ops-agent,flow-agent
+0049,반려동물용품 판매,상품 소싱·매입,급식기·급수기 공급처 후보 발굴·비교표 작성,ops-agent,carto-agent
+0050,반려동물용품 판매,상품 소싱·매입,급식기·급수기 샘플 입수 후 품질·사용성 평가,ops-agent,persona-agent
+0051,반려동물용품 판매,상품 소싱·매입,급식기·급수기 매입 단가·MOQ·결제조건 협상 준비,nego-agent,unit-agent
+0052,반려동물용품 판매,상품 소싱·매입,급식기·급수기 시즌별 발주량·안전재고 산정,ops-agent,flow-agent
+0053,반려동물용품 판매,상품 소싱·매입,하우스·방석·쿨매트 공급처 후보 발굴·비교표 작성,ops-agent,carto-agent
+0054,반려동물용품 판매,상품 소싱·매입,하우스·방석·쿨매트 샘플 입수 후 품질·사용성 평가,ops-agent,persona-agent
+0055,반려동물용품 판매,상품 소싱·매입,하우스·방석·쿨매트 매입 단가·MOQ·결제조건 협상 준비,nego-agent,unit-agent
+0056,반려동물용품 판매,상품 소싱·매입,하우스·방석·쿨매트 시즌별 발주량·안전재고 산정,ops-agent,flow-agent
+0057,반려동물용품 판매,상품 소싱·매입,스마트 펫기기(자동급식기·펫캠) 공급처 후보 발굴·비교표 작성,ops-agent,carto-agent
+0058,반려동물용품 판매,상품 소싱·매입,스마트 펫기기(자동급식기·펫캠) 샘플 입수 후 품질·사용성 평가,ops-agent,persona-agent
+0059,반려동물용품 판매,상품 소싱·매입,스마트 펫기기(자동급식기·펫캠) 매입 단가·MOQ·결제조건 협상 준비,nego-agent,unit-agent
+0060,반려동물용품 판매,상품 소싱·매입,스마트 펫기기(자동급식기·펫캠) 시즌별 발주량·안전재고 산정,ops-agent,flow-agent
+0061,반려동물용품 판매,상품 소싱·매입,덴탈·구강용품 공급처 후보 발굴·비교표 작성,ops-agent,carto-agent
+0062,반려동물용품 판매,상품 소싱·매입,덴탈·구강용품 샘플 입수 후 품질·사용성 평가,ops-agent,persona-agent
+0063,반려동물용품 판매,상품 소싱·매입,덴탈·구강용품 매입 단가·MOQ·결제조건 협상 준비,nego-agent,unit-agent
+0064,반려동물용품 판매,상품 소싱·매입,덴탈·구강용품 시즌별 발주량·안전재고 산정,ops-agent,flow-agent
+0065,반려동물용품 판매,상품 콘텐츠·상세페이지,건식 사료 상세페이지 원고 작성,spark-agent,quill-agent
+0066,반려동물용품 판매,상품 콘텐츠·상세페이지,건식 사료 대표 이미지·썸네일 제작,frame-agent,sense-agent
+0067,반려동물용품 판매,상품 콘텐츠·상세페이지,건식 사료 사용법·후기형 숏폼 영상 기획·편집,reel-agent,spark-agent
+0068,반려동물용품 판매,상품 콘텐츠·상세페이지,건식 사료 상품명·검색 키워드·태그 최적화,beacon-agent,radar-agent
+0069,반려동물용품 판매,상품 콘텐츠·상세페이지,건식 사료 표시·광고 문구 사전 검수,aegis-agent,lex-agent
+0070,반려동물용품 판매,상품 콘텐츠·상세페이지,습식·화식 사료 상세페이지 원고 작성,spark-agent,quill-agent
+0071,반려동물용품 판매,상품 콘텐츠·상세페이지,습식·화식 사료 대표 이미지·썸네일 제작,frame-agent,sense-agent
+0072,반려동물용품 판매,상품 콘텐츠·상세페이지,습식·화식 사료 사용법·후기형 숏폼 영상 기획·편집,reel-agent,spark-agent
+0073,반려동물용품 판매,상품 콘텐츠·상세페이지,습식·화식 사료 상품명·검색 키워드·태그 최적화,beacon-agent,radar-agent
+0074,반려동물용품 판매,상품 콘텐츠·상세페이지,습식·화식 사료 표시·광고 문구 사전 검수,aegis-agent,lex-agent
+0075,반려동물용품 판매,상품 콘텐츠·상세페이지,간식·트릿 상세페이지 원고 작성,spark-agent,quill-agent
+0076,반려동물용품 판매,상품 콘텐츠·상세페이지,간식·트릿 대표 이미지·썸네일 제작,frame-agent,sense-agent
+0077,반려동물용품 판매,상품 콘텐츠·상세페이지,간식·트릿 사용법·후기형 숏폼 영상 기획·편집,reel-agent,spark-agent
+0078,반려동물용품 판매,상품 콘텐츠·상세페이지,간식·트릿 상품명·검색 키워드·태그 최적화,beacon-agent,radar-agent
+0079,반려동물용품 판매,상품 콘텐츠·상세페이지,간식·트릿 표시·광고 문구 사전 검수,aegis-agent,lex-agent
+0080,반려동물용품 판매,상품 콘텐츠·상세페이지,영양제 상세페이지 원고 작성,spark-agent,quill-agent
+0081,반려동물용품 판매,상품 콘텐츠·상세페이지,영양제 대표 이미지·썸네일 제작,frame-agent,sense-agent
+0082,반려동물용품 판매,상품 콘텐츠·상세페이지,영양제 사용법·후기형 숏폼 영상 기획·편집,reel-agent,spark-agent
+0083,반려동물용품 판매,상품 콘텐츠·상세페이지,영양제 상품명·검색 키워드·태그 최적화,beacon-agent,radar-agent
+0084,반려동물용품 판매,상품 콘텐츠·상세페이지,영양제 표시·광고 문구 사전 검수,aegis-agent,lex-agent
+0085,반려동물용품 판매,상품 콘텐츠·상세페이지,배변패드·배변용품 상세페이지 원고 작성,spark-agent,quill-agent
+0086,반려동물용품 판매,상품 콘텐츠·상세페이지,배변패드·배변용품 대표 이미지·썸네일 제작,frame-agent,sense-agent
+0087,반려동물용품 판매,상품 콘텐츠·상세페이지,배변패드·배변용품 사용법·후기형 숏폼 영상 기획·편집,reel-agent,spark-agent
+0088,반려동물용품 판매,상품 콘텐츠·상세페이지,배변패드·배변용품 상품명·검색 키워드·태그 최적화,beacon-agent,radar-agent
+0089,반려동물용품 판매,상품 콘텐츠·상세페이지,배변패드·배변용품 표시·광고 문구 사전 검수,aegis-agent,lex-agent
+0090,반려동물용품 판매,상품 콘텐츠·상세페이지,고양이 모래 상세페이지 원고 작성,spark-agent,quill-agent
+0091,반려동물용품 판매,상품 콘텐츠·상세페이지,고양이 모래 대표 이미지·썸네일 제작,frame-agent,sense-agent
+0092,반려동물용품 판매,상품 콘텐츠·상세페이지,고양이 모래 사용법·후기형 숏폼 영상 기획·편집,reel-agent,spark-agent
+0093,반려동물용품 판매,상품 콘텐츠·상세페이지,고양이 모래 상품명·검색 키워드·태그 최적화,beacon-agent,radar-agent
+0094,반려동물용품 판매,상품 콘텐츠·상세페이지,고양이 모래 표시·광고 문구 사전 검수,aegis-agent,lex-agent
+0095,반려동물용품 판매,상품 콘텐츠·상세페이지,장난감 상세페이지 원고 작성,spark-agent,quill-agent
+0096,반려동물용품 판매,상품 콘텐츠·상세페이지,장난감 대표 이미지·썸네일 제작,frame-agent,sense-agent
+0097,반려동물용품 판매,상품 콘텐츠·상세페이지,장난감 사용법·후기형 숏폼 영상 기획·편집,reel-agent,spark-agent
+0098,반려동물용품 판매,상품 콘텐츠·상세페이지,장난감 상품명·검색 키워드·태그 최적화,beacon-agent,radar-agent
+0099,반려동물용품 판매,상품 콘텐츠·상세페이지,장난감 표시·광고 문구 사전 검수,aegis-agent,lex-agent
+0100,반려동물용품 판매,상품 콘텐츠·상세페이지,의류·액세서리 상세페이지 원고 작성,spark-agent,quill-agent
+0101,반려동물용품 판매,상품 콘텐츠·상세페이지,의류·액세서리 대표 이미지·썸네일 제작,frame-agent,sense-agent
+0102,반려동물용품 판매,상품 콘텐츠·상세페이지,의류·액세서리 사용법·후기형 숏폼 영상 기획·편집,reel-agent,spark-agent
+0103,반려동물용품 판매,상품 콘텐츠·상세페이지,의류·액세서리 상품명·검색 키워드·태그 최적화,beacon-agent,radar-agent
+0104,반려동물용품 판매,상품 콘텐츠·상세페이지,의류·액세서리 표시·광고 문구 사전 검수,aegis-agent,lex-agent
+0105,반려동물용품 판매,상품 콘텐츠·상세페이지,하네스·리드줄·목줄 상세페이지 원고 작성,spark-agent,quill-agent
+0106,반려동물용품 판매,상품 콘텐츠·상세페이지,하네스·리드줄·목줄 대표 이미지·썸네일 제작,frame-agent,sense-agent
+0107,반려동물용품 판매,상품 콘텐츠·상세페이지,하네스·리드줄·목줄 사용법·후기형 숏폼 영상 기획·편집,reel-agent,spark-agent
+0108,반려동물용품 판매,상품 콘텐츠·상세페이지,하네스·리드줄·목줄 상품명·검색 키워드·태그 최적화,beacon-agent,radar-agent
+0109,반려동물용품 판매,상품 콘텐츠·상세페이지,하네스·리드줄·목줄 표시·광고 문구 사전 검수,aegis-agent,lex-agent
+0110,반려동물용품 판매,상품 콘텐츠·상세페이지,이동장·카시트·유모차 상세페이지 원고 작성,spark-agent,quill-agent
+0111,반려동물용품 판매,상품 콘텐츠·상세페이지,이동장·카시트·유모차 대표 이미지·썸네일 제작,frame-agent,sense-agent
+0112,반려동물용품 판매,상품 콘텐츠·상세페이지,이동장·카시트·유모차 사용법·후기형 숏폼 영상 기획·편집,reel-agent,spark-agent
+0113,반려동물용품 판매,상품 콘텐츠·상세페이지,이동장·카시트·유모차 상품명·검색 키워드·태그 최적화,beacon-agent,radar-agent
+0114,반려동물용품 판매,상품 콘텐츠·상세페이지,이동장·카시트·유모차 표시·광고 문구 사전 검수,aegis-agent,lex-agent
+0115,반려동물용품 판매,상품 콘텐츠·상세페이지,미용·목욕용품 상세페이지 원고 작성,spark-agent,quill-agent
+0116,반려동물용품 판매,상품 콘텐츠·상세페이지,미용·목욕용품 대표 이미지·썸네일 제작,frame-agent,sense-agent
+0117,반려동물용품 판매,상품 콘텐츠·상세페이지,미용·목욕용품 사용법·후기형 숏폼 영상 기획·편집,reel-agent,spark-agent
+0118,반려동물용품 판매,상품 콘텐츠·상세페이지,미용·목욕용품 상품명·검색 키워드·태그 최적화,beacon-agent,radar-agent
+0119,반려동물용품 판매,상품 콘텐츠·상세페이지,미용·목욕용품 표시·광고 문구 사전 검수,aegis-agent,lex-agent
+0120,반려동물용품 판매,상품 콘텐츠·상세페이지,탈취·위생용품 상세페이지 원고 작성,spark-agent,quill-agent
+0121,반려동물용품 판매,상품 콘텐츠·상세페이지,탈취·위생용품 대표 이미지·썸네일 제작,frame-agent,sense-agent
+0122,반려동물용품 판매,상품 콘텐츠·상세페이지,탈취·위생용품 사용법·후기형 숏폼 영상 기획·편집,reel-agent,spark-agent
+0123,반려동물용품 판매,상품 콘텐츠·상세페이지,탈취·위생용품 상품명·검색 키워드·태그 최적화,beacon-agent,radar-agent
+0124,반려동물용품 판매,상품 콘텐츠·상세페이지,탈취·위생용품 표시·광고 문구 사전 검수,aegis-agent,lex-agent
+0125,반려동물용품 판매,상품 콘텐츠·상세페이지,급식기·급수기 상세페이지 원고 작성,spark-agent,quill-agent
+0126,반려동물용품 판매,상품 콘텐츠·상세페이지,급식기·급수기 대표 이미지·썸네일 제작,frame-agent,sense-agent
+0127,반려동물용품 판매,상품 콘텐츠·상세페이지,급식기·급수기 사용법·후기형 숏폼 영상 기획·편집,reel-agent,spark-agent
+0128,반려동물용품 판매,상품 콘텐츠·상세페이지,급식기·급수기 상품명·검색 키워드·태그 최적화,beacon-agent,radar-agent
+0129,반려동물용품 판매,상품 콘텐츠·상세페이지,급식기·급수기 표시·광고 문구 사전 검수,aegis-agent,lex-agent
+0130,반려동물용품 판매,상품 콘텐츠·상세페이지,하우스·방석·쿨매트 상세페이지 원고 작성,spark-agent,quill-agent
+0131,반려동물용품 판매,상품 콘텐츠·상세페이지,하우스·방석·쿨매트 대표 이미지·썸네일 제작,frame-agent,sense-agent
+0132,반려동물용품 판매,상품 콘텐츠·상세페이지,하우스·방석·쿨매트 사용법·후기형 숏폼 영상 기획·편집,reel-agent,spark-agent
+0133,반려동물용품 판매,상품 콘텐츠·상세페이지,하우스·방석·쿨매트 상품명·검색 키워드·태그 최적화,beacon-agent,radar-agent
+0134,반려동물용품 판매,상품 콘텐츠·상세페이지,하우스·방석·쿨매트 표시·광고 문구 사전 검수,aegis-agent,lex-agent
+0135,반려동물용품 판매,상품 콘텐츠·상세페이지,스마트 펫기기(자동급식기·펫캠) 상세페이지 원고 작성,spark-agent,quill-agent
+0136,반려동물용품 판매,상품 콘텐츠·상세페이지,스마트 펫기기(자동급식기·펫캠) 대표 이미지·썸네일 제작,frame-agent,sense-agent
+0137,반려동물용품 판매,상품 콘텐츠·상세페이지,스마트 펫기기(자동급식기·펫캠) 사용법·후기형 숏폼 영상 기획·편집,reel-agent,spark-agent
+0138,반려동물용품 판매,상품 콘텐츠·상세페이지,스마트 펫기기(자동급식기·펫캠) 상품명·검색 키워드·태그 최적화,beacon-agent,radar-agent
+0139,반려동물용품 판매,상품 콘텐츠·상세페이지,스마트 펫기기(자동급식기·펫캠) 표시·광고 문구 사전 검수,aegis-agent,lex-agent
+0140,반려동물용품 판매,상품 콘텐츠·상세페이지,덴탈·구강용품 상세페이지 원고 작성,spark-agent,quill-agent
+0141,반려동물용품 판매,상품 콘텐츠·상세페이지,덴탈·구강용품 대표 이미지·썸네일 제작,frame-agent,sense-agent
+0142,반려동물용품 판매,상품 콘텐츠·상세페이지,덴탈·구강용품 사용법·후기형 숏폼 영상 기획·편집,reel-agent,spark-agent
+0143,반려동물용품 판매,상품 콘텐츠·상세페이지,덴탈·구강용품 상품명·검색 키워드·태그 최적화,beacon-agent,radar-agent
+0144,반려동물용품 판매,상품 콘텐츠·상세페이지,덴탈·구강용품 표시·광고 문구 사전 검수,aegis-agent,lex-agent
+0145,반려동물용품 판매,판매 채널 운영,네이버 스마트스토어 입점 신청·판매자 정보·서류 등록,ops-agent,lex-agent
+0146,반려동물용품 판매,판매 채널 운영,네이버 스마트스토어 상품 등록·옵션·묶음 구성,ops-agent,beacon-agent
+0147,반려동물용품 판매,판매 채널 운영,네이버 스마트스토어 판매가·할인·쿠폰 설정,pricex-agent,unit-agent
+0148,반려동물용품 판매,판매 채널 운영,네이버 스마트스토어 주간 정산 내역 대조,ledger-agent,ops-agent
+0149,반려동물용품 판매,판매 채널 운영,네이버 스마트스토어 판매자 등급·페널티 지표 점검,ops-agent,compass-agent
+0150,반려동물용품 판매,판매 채널 운영,네이버 스마트스토어 리뷰 모니터링·답글 작성,echo-agent,loyal-agent
+0151,반려동물용품 판매,판매 채널 운영,네이버 스마트스토어 광고 캠페인 운영·입찰 조정,boost-agent,radar-agent
+0152,반려동물용품 판매,판매 채널 운영,네이버 스마트스토어 기획전·프로모션 참여 신청,boost-agent,pricex-agent
+0153,반려동물용품 판매,판매 채널 운영,네이버 스마트스토어 상품 문의(Q&A) 응대,closer-agent,echo-agent
+0154,반려동물용품 판매,판매 채널 운영,네이버 스마트스토어 배송 정책 설정·지연 건 처리,ops-agent,closer-agent
+0155,반려동물용품 판매,판매 채널 운영,쿠팡 입점 신청·판매자 정보·서류 등록,ops-agent,lex-agent
+0156,반려동물용품 판매,판매 채널 운영,쿠팡 상품 등록·옵션·묶음 구성,ops-agent,beacon-agent
+0157,반려동물용품 판매,판매 채널 운영,쿠팡 판매가·할인·쿠폰 설정,pricex-agent,unit-agent
+0158,반려동물용품 판매,판매 채널 운영,쿠팡 주간 정산 내역 대조,ledger-agent,ops-agent
+0159,반려동물용품 판매,판매 채널 운영,쿠팡 판매자 등급·페널티 지표 점검,ops-agent,compass-agent
+0160,반려동물용품 판매,판매 채널 운영,쿠팡 리뷰 모니터링·답글 작성,echo-agent,loyal-agent
+0161,반려동물용품 판매,판매 채널 운영,쿠팡 광고 캠페인 운영·입찰 조정,boost-agent,radar-agent
+0162,반려동물용품 판매,판매 채널 운영,쿠팡 기획전·프로모션 참여 신청,boost-agent,pricex-agent
+0163,반려동물용품 판매,판매 채널 운영,쿠팡 상품 문의(Q&A) 응대,closer-agent,echo-agent
+0164,반려동물용품 판매,판매 채널 운영,쿠팡 배송 정책 설정·지연 건 처리,ops-agent,closer-agent
+0165,반려동물용품 판매,판매 채널 운영,자사몰 입점 신청·판매자 정보·서류 등록,ops-agent,lex-agent
+0166,반려동물용품 판매,판매 채널 운영,자사몰 상품 등록·옵션·묶음 구성,ops-agent,beacon-agent
+0167,반려동물용품 판매,판매 채널 운영,자사몰 판매가·할인·쿠폰 설정,pricex-agent,unit-agent
+0168,반려동물용품 판매,판매 채널 운영,자사몰 주간 정산 내역 대조,ledger-agent,ops-agent
+0169,반려동물용품 판매,판매 채널 운영,자사몰 판매자 등급·페널티 지표 점검,ops-agent,compass-agent
+0170,반려동물용품 판매,판매 채널 운영,자사몰 리뷰 모니터링·답글 작성,echo-agent,loyal-agent
+0171,반려동물용품 판매,판매 채널 운영,자사몰 광고 캠페인 운영·입찰 조정,boost-agent,radar-agent
+0172,반려동물용품 판매,판매 채널 운영,자사몰 기획전·프로모션 참여 신청,boost-agent,pricex-agent
+0173,반려동물용품 판매,판매 채널 운영,자사몰 상품 문의(Q&A) 응대,closer-agent,echo-agent
+0174,반려동물용품 판매,판매 채널 운영,자사몰 배송 정책 설정·지연 건 처리,ops-agent,closer-agent
+0175,반려동물용품 판매,판매 채널 운영,11번가 입점 신청·판매자 정보·서류 등록,ops-agent,lex-agent
+0176,반려동물용품 판매,판매 채널 운영,11번가 상품 등록·옵션·묶음 구성,ops-agent,beacon-agent
+0177,반려동물용품 판매,판매 채널 운영,11번가 판매가·할인·쿠폰 설정,pricex-agent,unit-agent
+0178,반려동물용품 판매,판매 채널 운영,11번가 주간 정산 내역 대조,ledger-agent,ops-agent
+0179,반려동물용품 판매,판매 채널 운영,11번가 판매자 등급·페널티 지표 점검,ops-agent,compass-agent
+0180,반려동물용품 판매,판매 채널 운영,11번가 리뷰 모니터링·답글 작성,echo-agent,loyal-agent
+0181,반려동물용품 판매,판매 채널 운영,11번가 광고 캠페인 운영·입찰 조정,boost-agent,radar-agent
+0182,반려동물용품 판매,판매 채널 운영,11번가 기획전·프로모션 참여 신청,boost-agent,pricex-agent
+0183,반려동물용품 판매,판매 채널 운영,11번가 상품 문의(Q&A) 응대,closer-agent,echo-agent
+0184,반려동물용품 판매,판매 채널 운영,11번가 배송 정책 설정·지연 건 처리,ops-agent,closer-agent
+0185,반려동물용품 판매,판매 채널 운영,G마켓·옥션 입점 신청·판매자 정보·서류 등록,ops-agent,lex-agent
+0186,반려동물용품 판매,판매 채널 운영,G마켓·옥션 상품 등록·옵션·묶음 구성,ops-agent,beacon-agent
+0187,반려동물용품 판매,판매 채널 운영,G마켓·옥션 판매가·할인·쿠폰 설정,pricex-agent,unit-agent
+0188,반려동물용품 판매,판매 채널 운영,G마켓·옥션 주간 정산 내역 대조,ledger-agent,ops-agent
+0189,반려동물용품 판매,판매 채널 운영,G마켓·옥션 판매자 등급·페널티 지표 점검,ops-agent,compass-agent
+0190,반려동물용품 판매,판매 채널 운영,G마켓·옥션 리뷰 모니터링·답글 작성,echo-agent,loyal-agent
+0191,반려동물용품 판매,판매 채널 운영,G마켓·옥션 광고 캠페인 운영·입찰 조정,boost-agent,radar-agent
+0192,반려동물용품 판매,판매 채널 운영,G마켓·옥션 기획전·프로모션 참여 신청,boost-agent,pricex-agent
+0193,반려동물용품 판매,판매 채널 운영,G마켓·옥션 상품 문의(Q&A) 응대,closer-agent,echo-agent
+0194,반려동물용품 판매,판매 채널 운영,G마켓·옥션 배송 정책 설정·지연 건 처리,ops-agent,closer-agent
+0195,반려동물용품 판매,판매 채널 운영,카카오톡 선물하기 입점 신청·판매자 정보·서류 등록,ops-agent,lex-agent
+0196,반려동물용품 판매,판매 채널 운영,카카오톡 선물하기 상품 등록·옵션·묶음 구성,ops-agent,beacon-agent
+0197,반려동물용품 판매,판매 채널 운영,카카오톡 선물하기 판매가·할인·쿠폰 설정,pricex-agent,unit-agent
+0198,반려동물용품 판매,판매 채널 운영,카카오톡 선물하기 주간 정산 내역 대조,ledger-agent,ops-agent
+0199,반려동물용품 판매,판매 채널 운영,카카오톡 선물하기 판매자 등급·페널티 지표 점검,ops-agent,compass-agent
+0200,반려동물용품 판매,판매 채널 운영,카카오톡 선물하기 리뷰 모니터링·답글 작성,echo-agent,loyal-agent
+0201,반려동물용품 판매,판매 채널 운영,카카오톡 선물하기 광고 캠페인 운영·입찰 조정,boost-agent,radar-agent
+0202,반려동물용품 판매,판매 채널 운영,카카오톡 선물하기 기획전·프로모션 참여 신청,boost-agent,pricex-agent
+0203,반려동물용품 판매,판매 채널 운영,카카오톡 선물하기 상품 문의(Q&A) 응대,closer-agent,echo-agent
+0204,반려동물용품 판매,판매 채널 운영,카카오톡 선물하기 배송 정책 설정·지연 건 처리,ops-agent,closer-agent
+0205,반려동물용품 판매,판매 채널 운영,어바웃펫 입점 신청·판매자 정보·서류 등록,ops-agent,lex-agent
+0206,반려동물용품 판매,판매 채널 운영,어바웃펫 상품 등록·옵션·묶음 구성,ops-agent,beacon-agent
+0207,반려동물용품 판매,판매 채널 운영,어바웃펫 판매가·할인·쿠폰 설정,pricex-agent,unit-agent
+0208,반려동물용품 판매,판매 채널 운영,어바웃펫 주간 정산 내역 대조,ledger-agent,ops-agent
+0209,반려동물용품 판매,판매 채널 운영,어바웃펫 판매자 등급·페널티 지표 점검,ops-agent,compass-agent
+0210,반려동물용품 판매,판매 채널 운영,어바웃펫 리뷰 모니터링·답글 작성,echo-agent,loyal-agent
+0211,반려동물용품 판매,판매 채널 운영,어바웃펫 광고 캠페인 운영·입찰 조정,boost-agent,radar-agent
+0212,반려동물용품 판매,판매 채널 운영,어바웃펫 기획전·프로모션 참여 신청,boost-agent,pricex-agent
+0213,반려동물용품 판매,판매 채널 운영,어바웃펫 상품 문의(Q&A) 응대,closer-agent,echo-agent
+0214,반려동물용품 판매,판매 채널 운영,어바웃펫 배송 정책 설정·지연 건 처리,ops-agent,closer-agent
+0215,반려동물용품 판매,판매 채널 운영,펫프렌즈 입점 신청·판매자 정보·서류 등록,ops-agent,lex-agent
+0216,반려동물용품 판매,판매 채널 운영,펫프렌즈 상품 등록·옵션·묶음 구성,ops-agent,beacon-agent
+0217,반려동물용품 판매,판매 채널 운영,펫프렌즈 판매가·할인·쿠폰 설정,pricex-agent,unit-agent
+0218,반려동물용품 판매,판매 채널 운영,펫프렌즈 주간 정산 내역 대조,ledger-agent,ops-agent
+0219,반려동물용품 판매,판매 채널 운영,펫프렌즈 판매자 등급·페널티 지표 점검,ops-agent,compass-agent
+0220,반려동물용품 판매,판매 채널 운영,펫프렌즈 리뷰 모니터링·답글 작성,echo-agent,loyal-agent
+0221,반려동물용품 판매,판매 채널 운영,펫프렌즈 광고 캠페인 운영·입찰 조정,boost-agent,radar-agent
+0222,반려동물용품 판매,판매 채널 운영,펫프렌즈 기획전·프로모션 참여 신청,boost-agent,pricex-agent
+0223,반려동물용품 판매,판매 채널 운영,펫프렌즈 상품 문의(Q&A) 응대,closer-agent,echo-agent
+0224,반려동물용품 판매,판매 채널 운영,펫프렌즈 배송 정책 설정·지연 건 처리,ops-agent,closer-agent
+0225,반려동물용품 판매,판매 채널 운영,오늘의집 입점 신청·판매자 정보·서류 등록,ops-agent,lex-agent
+0226,반려동물용품 판매,판매 채널 운영,오늘의집 상품 등록·옵션·묶음 구성,ops-agent,beacon-agent
+0227,반려동물용품 판매,판매 채널 운영,오늘의집 판매가·할인·쿠폰 설정,pricex-agent,unit-agent
+0228,반려동물용품 판매,판매 채널 운영,오늘의집 주간 정산 내역 대조,ledger-agent,ops-agent
+0229,반려동물용품 판매,판매 채널 운영,오늘의집 판매자 등급·페널티 지표 점검,ops-agent,compass-agent
+0230,반려동물용품 판매,판매 채널 운영,오늘의집 리뷰 모니터링·답글 작성,echo-agent,loyal-agent
+0231,반려동물용품 판매,판매 채널 운영,오늘의집 광고 캠페인 운영·입찰 조정,boost-agent,radar-agent
+0232,반려동물용품 판매,판매 채널 운영,오늘의집 기획전·프로모션 참여 신청,boost-agent,pricex-agent
+0233,반려동물용품 판매,판매 채널 운영,오늘의집 상품 문의(Q&A) 응대,closer-agent,echo-agent
+0234,반려동물용품 판매,판매 채널 운영,오늘의집 배송 정책 설정·지연 건 처리,ops-agent,closer-agent
+0235,반려동물용품 판매,판매 채널 운영,인스타그램 샵 입점 신청·판매자 정보·서류 등록,ops-agent,lex-agent
+0236,반려동물용품 판매,판매 채널 운영,인스타그램 샵 상품 등록·옵션·묶음 구성,ops-agent,beacon-agent
+0237,반려동물용품 판매,판매 채널 운영,인스타그램 샵 판매가·할인·쿠폰 설정,pricex-agent,unit-agent
+0238,반려동물용품 판매,판매 채널 운영,인스타그램 샵 주간 정산 내역 대조,ledger-agent,ops-agent
+0239,반려동물용품 판매,판매 채널 운영,인스타그램 샵 판매자 등급·페널티 지표 점검,ops-agent,compass-agent
+0240,반려동물용품 판매,판매 채널 운영,인스타그램 샵 리뷰 모니터링·답글 작성,echo-agent,loyal-agent
+0241,반려동물용품 판매,판매 채널 운영,인스타그램 샵 광고 캠페인 운영·입찰 조정,boost-agent,radar-agent
+0242,반려동물용품 판매,판매 채널 운영,인스타그램 샵 기획전·프로모션 참여 신청,boost-agent,pricex-agent
+0243,반려동물용품 판매,판매 채널 운영,인스타그램 샵 상품 문의(Q&A) 응대,closer-agent,echo-agent
+0244,반려동물용품 판매,판매 채널 운영,인스타그램 샵 배송 정책 설정·지연 건 처리,ops-agent,closer-agent
+0245,반려동물용품 판매,법정 표시·인증·규제,사료 포장재 의무 표시사항(성분등록번호·명칭·등록성분량·원료) 대조 점검,aegis-agent,lex-agent
+0246,반려동물용품 판매,법정 표시·인증·규제,사료 제조(수입) 연월일·유통기한 표기 확인,aegis-agent,lex-agent
+0247,반려동물용품 판매,법정 표시·인증·규제,사료 제조·수입업자 상호·주소·전화번호 표기 확인,aegis-agent,lex-agent
+0248,반려동물용품 판매,법정 표시·인증·규제,사료 주의사항·한글 표기 누락 점검,aegis-agent,lex-agent
+0249,반려동물용품 판매,법정 표시·인증·규제,'반려동물완전사료' 표시 가능 여부(영양 기준 충족 근거) 확인,aegis-agent,lex-agent
+0250,반려동물용품 판매,법정 표시·인증·규제,제품명에 원료명 사용 시 해당 원료 함량 공개 여부 확인,aegis-agent,lex-agent
+0251,반려동물용품 판매,법정 표시·인증·규제,'유기' 표시 제품의 친환경 인증 보유 확인,aegis-agent,lex-agent
+0252,반려동물용품 판매,법정 표시·인증·규제,'사람이 먹을 수 있는' 표현 사용 요건 확인,aegis-agent,lex-agent
+0253,반려동물용품 판매,법정 표시·인증·규제,'무보존제' 표시 근거 자료 확보,aegis-agent,lex-agent
+0254,반려동물용품 판매,법정 표시·인증·규제,OEM 사료의 유통전문판매업체 표시 방식 정리,aegis-agent,lex-agent
+0255,반려동물용품 판매,법정 표시·인증·규제,영양제 상세페이지 질병명·치료 효능 표현 제거,aegis-agent,lex-agent
+0256,반려동물용품 판매,법정 표시·인증·규제,영양제 기능성 원료 함량 표시와 시험성적서 대조,aegis-agent,fraud-agent
+0257,반려동물용품 판매,법정 표시·인증·규제,동물용의약품 해당 여부 확인 후 온라인 판매 제외,aegis-agent,lex-agent
+0258,반려동물용품 판매,법정 표시·인증·규제,구충·진드기·심장사상충 관련 금칙어 필터 목록 관리,aegis-agent,automaton-agent
+0259,반려동물용품 판매,법정 표시·인증·규제,탈취제의 동물용의약외품·생활화학제품 분류 확인,aegis-agent,lex-agent
+0260,반려동물용품 판매,법정 표시·인증·규제,생활화학제품(탈취제·세정제) 안전기준 확인 마크·신고번호 확인,aegis-agent,lex-agent
+0261,반려동물용품 판매,법정 표시·인증·규제,반려동물 물휴지 유해물질 시험성적서 확보,aegis-agent,lex-agent
+0262,반려동물용품 판매,법정 표시·인증·규제,전기용품(드라이어·자동급식기·펫캠) KC 인증번호 확인,aegis-agent,lex-agent
+0263,반려동물용품 판매,법정 표시·인증·규제,무선 기기(펫캠·GPS 트래커) 전파 인증 확인,aegis-agent,lex-agent
+0264,반려동물용품 판매,법정 표시·인증·규제,수입 사료 수입신고·검역 서류 확인,aegis-agent,global-agent
+0265,반려동물용품 판매,법정 표시·인증·규제,수입 용품 원산지 표시 확인,aegis-agent,lex-agent
+0266,반려동물용품 판매,법정 표시·인증·규제,전자상거래법 상품정보제공고시 항목 작성,aegis-agent,lex-agent
+0267,반려동물용품 판매,법정 표시·인증·규제,청약철회 제한 상품(위생·개봉) 고지 문구 작성,aegis-agent,lex-agent
+0268,반려동물용품 판매,법정 표시·인증·규제,할인 전 가격(정가) 표시 근거 관리,aegis-agent,pricex-agent
+0269,반려동물용품 판매,법정 표시·인증·규제,'최저가'·'1위' 등 비교 표현 근거 자료 관리,aegis-agent,lex-agent
+0270,반려동물용품 판매,법정 표시·인증·규제,후기 이벤트 경제적 대가 표시(뒷광고) 점검,aegis-agent,lex-agent
+0271,반려동물용품 판매,법정 표시·인증·규제,인플루언서 협찬 표기 가이드 배포,aegis-agent,stage-agent
+0272,반려동물용품 판매,법정 표시·인증·규제,펫 미용용품 성분·사용 주의 표시 확인,aegis-agent,lex-agent
+0273,반려동물용품 판매,법정 표시·인증·규제,장난감 소재·소형 부품 삼킴 주의 문구 확인,aegis-agent,lex-agent
+0274,반려동물용품 판매,법정 표시·인증·규제,리콜·판매중지 공지 모니터링,aegis-agent,signal-agent
+0275,반려동물용품 판매,법정 표시·인증·규제,플랫폼 판매 금지 품목 정책 변경 모니터링,aegis-agent,radar-agent
+0276,반려동물용품 판매,법정 표시·인증·규제,표시·광고 위반 신고 접수 시 대응 절차 운영,crisis-agent,lex-agent
+0277,반려동물용품 판매,가격·원가·수익,상품별 원가(매입가·포장·배송·수수료) 계산표 작성,unit-agent,pricex-agent
+0278,반려동물용품 판매,가격·원가·수익,채널별 수수료 반영 실마진 비교,unit-agent,pricex-agent
+0279,반려동물용품 판매,가격·원가·수익,최소 판매가(손익분기 가격) 설정,unit-agent,pricex-agent
+0280,반려동물용품 판매,가격·원가·수익,묶음·대용량 상품 가격 구조 설계,pricex-agent,unit-agent
+0281,반려동물용품 판매,가격·원가·수익,정기배송 할인율 설계,pricex-agent,loyal-agent
+0282,반려동물용품 판매,가격·원가·수익,무료배송 기준 금액 설정,pricex-agent,unit-agent
+0283,반려동물용품 판매,가격·원가·수익,쿠폰·적립금 원가 영향 계산,unit-agent,pricex-agent
+0284,반려동물용품 판매,가격·원가·수익,경쟁 상품 가격 주간 모니터링,radar-agent,pricex-agent
+0285,반려동물용품 판매,가격·원가·수익,가격 인상 공지·시점 설계,pricex-agent,echo-agent
+0286,반려동물용품 판매,가격·원가·수익,재고 소진용 할인 가격 산정,contra-agent,unit-agent
+0287,반려동물용품 판매,가격·원가·수익,신상품 런칭가 결정,pricex-agent,unit-agent
+0288,반려동물용품 판매,가격·원가·수익,고객 획득 비용(CAC) 채널별 계산,unit-agent,pricex-agent
+0289,반려동물용품 판매,가격·원가·수익,고객 생애가치(LTV) 계산,unit-agent,loyal-agent
+0290,반려동물용품 판매,가격·원가·수익,SKU별 공헌이익 순위표 작성,unit-agent,pricex-agent
+0291,반려동물용품 판매,가격·원가·수익,적자 SKU 정리·대체 결정,unit-agent,devil-agent
+0292,반려동물용품 판매,가격·원가·수익,환율 변동에 따른 수입 상품 가격 재산정,unit-agent,global-agent
+0293,반려동물용품 판매,가격·원가·수익,도매·B2B 가격표 작성,pricex-agent,unit-agent
+0294,반려동물용품 판매,가격·원가·수익,사은품 구성 원가 한도 설정,unit-agent,pricex-agent
+0295,반려동물용품 판매,가격·원가·수익,가격 표기(단위가격·용량당 가격) 정리,pricex-agent,aegis-agent
+0296,반려동물용품 판매,가격·원가·수익,월간 매출총이익 리포트 작성,unit-agent,treasury-agent
+0297,반려동물용품 판매,재고·물류·배송,입고 검수(수량·유통기한·파손) 체크리스트 운영,ops-agent,flow-agent
+0298,반려동물용품 판매,재고·물류·배송,SKU·바코드 체계 정리,ops-agent,flow-agent
+0299,반려동물용품 판매,재고·물류·배송,재고 실사 주기 운영,ops-agent,flow-agent
+0300,반려동물용품 판매,재고·물류·배송,유통기한 임박 사료·간식 선출고 관리,ops-agent,flow-agent
+0301,반려동물용품 판매,재고·물류·배송,안전재고 미달 알림 설정,automaton-agent,ops-agent
+0302,반려동물용품 판매,재고·물류·배송,장기 재고 처분 계획,ops-agent,contra-agent
+0303,반려동물용품 판매,재고·물류·배송,3PL·풀필먼트 업체 비교,ops-agent,unit-agent
+0304,반려동물용품 판매,재고·물류·배송,택배사 계약 단가 비교·협상,nego-agent,ops-agent
+0305,반려동물용품 판매,재고·물류·배송,포장재 규격·완충재 표준화,ops-agent,flow-agent
+0306,반려동물용품 판매,재고·물류·배송,대형·중량 상품(사료 대포장·모래) 배송비 정책 설정,ops-agent,flow-agent
+0307,반려동물용품 판매,재고·물류·배송,신선·냉장 간식 배송 방법 결정,ops-agent,flow-agent
+0308,반려동물용품 판매,재고·물류·배송,합포장 기준 정리,ops-agent,flow-agent
+0309,반려동물용품 판매,재고·물류·배송,출고 마감 시간·당일출고 기준 설정,ops-agent,flow-agent
+0310,반려동물용품 판매,재고·물류·배송,배송 지연 사전 안내 문자 운영,closer-agent,automaton-agent
+0311,반려동물용품 판매,재고·물류·배송,명절·연휴 택배 마감 일정 공지,ops-agent,stage-agent
+0312,반려동물용품 판매,재고·물류·배송,도서산간 추가 배송비 정책,ops-agent,flow-agent
+0313,반려동물용품 판매,재고·물류·배송,파손·오배송 원인 분석,ops-agent,flow-agent
+0314,반려동물용품 판매,재고·물류·배송,반품 회수·재입고 검수 절차,ops-agent,flow-agent
+0315,반려동물용품 판매,재고·물류·배송,반품 상품 재판매·폐기 판정 기준,ops-agent,flow-agent
+0316,반려동물용품 판매,재고·물류·배송,쿠팡 로켓그로스 입고 일정·라벨 작업,ops-agent,flow-agent
+0317,반려동물용품 판매,재고·물류·배송,창고 보관료 월간 점검,ops-agent,unit-agent
+0318,반려동물용품 판매,재고·물류·배송,재고 회전율 월간 리포트,ops-agent,compass-agent
+0319,반려동물용품 판매,재고·물류·배송,품절 상품 재입고 알림 운영,loyal-agent,automaton-agent
+0320,반려동물용품 판매,재고·물류·배송,공급처 납기 지연 시 대체 공급 확보,ops-agent,runway-agent
+0321,반려동물용품 판매,재고·물류·배송,물류 사고 보험 가입 여부 점검,shield-agent,ops-agent
+0322,반려동물용품 판매,주문·고객응대·CS,주문 접수·결제 확인 처리,ops-agent,closer-agent
+0323,반려동물용품 판매,주문·고객응대·CS,결제 오류·미입금 주문 안내,closer-agent,echo-agent
+0324,반려동물용품 판매,주문·고객응대·CS,주소 변경·주문 취소 요청 처리,closer-agent,echo-agent
+0325,반려동물용품 판매,주문·고객응대·CS,상품 추천 상담(반려동물 종·나이·체중별),closer-agent,echo-agent
+0326,반려동물용품 판매,주문·고객응대·CS,사료 전환 방법 안내 문구 작성,closer-agent,aegis-agent
+0327,반려동물용품 판매,주문·고객응대·CS,알레르기·성분 문의 답변(의학적 판단은 수의사 안내),closer-agent,aegis-agent
+0328,반려동물용품 판매,주문·고객응대·CS,사이즈 문의(의류·하네스) 응대 가이드 작성,closer-agent,echo-agent
+0329,반려동물용품 판매,주문·고객응대·CS,교환·반품 접수 처리,closer-agent,echo-agent
+0330,반려동물용품 판매,주문·고객응대·CS,불량·파손 사진 접수 후 보상 기준 적용,closer-agent,echo-agent
+0331,반려동물용품 판매,주문·고객응대·CS,환불 처리·완료 안내,ops-agent,closer-agent
+0332,반려동물용품 판매,주문·고객응대·CS,화난 고객 1:1 응대·사과문 작성,echo-agent,closer-agent
+0333,반려동물용품 판매,주문·고객응대·CS,반복 문의 FAQ 정리,closer-agent,legacy-agent
+0334,반려동물용품 판매,주문·고객응대·CS,카카오톡 채널 상담 운영,closer-agent,echo-agent
+0335,반려동물용품 판매,주문·고객응대·CS,상담 응대 매크로·템플릿 관리,closer-agent,automaton-agent
+0336,반려동물용품 판매,주문·고객응대·CS,상담 응답 시간 지표 관리,closer-agent,compass-agent
+0337,반려동물용품 판매,주문·고객응대·CS,부재 시간 자동응답 설정,automaton-agent,closer-agent
+0338,반려동물용품 판매,주문·고객응대·CS,구매 후 사용법 안내 메시지 발송,loyal-agent,automaton-agent
+0339,반려동물용품 판매,주문·고객응대·CS,리뷰 요청 메시지 발송,loyal-agent,closer-agent
+0340,반려동물용품 판매,주문·고객응대·CS,부정 리뷰 원인 분석·개선 반영,echo-agent,ghost-agent
+0341,반려동물용품 판매,주문·고객응대·CS,악성 리뷰·허위 리뷰 대응,crisis-agent,echo-agent
+0342,반려동물용품 판매,주문·고객응대·CS,소비자원·플랫폼 분쟁 접수 대응,lex-agent,closer-agent
+0343,반려동물용품 판매,주문·고객응대·CS,반려동물 이상 반응 신고 접수 절차 운영,crisis-agent,aegis-agent
+0344,반려동물용품 판매,주문·고객응대·CS,고객 주문 데이터 개인정보 마스킹·보관 기간 관리,privacy-agent,ops-agent
+0345,반려동물용품 판매,주문·고객응대·CS,상담 기록 CRM 입력,closer-agent,echo-agent
+0346,반려동물용품 판매,주문·고객응대·CS,고객 문의 유형 월간 분석,radar-agent,closer-agent
+0347,반려동물용품 판매,회원·재구매·정기배송,회원 등급·혜택 체계 설계,loyal-agent,closer-agent
+0348,반려동물용품 판매,회원·재구매·정기배송,첫 구매 고객 환영 메시지 시퀀스,loyal-agent,closer-agent
+0349,반려동물용품 판매,회원·재구매·정기배송,사료 소진 시점 재구매 알림 설계,loyal-agent,automaton-agent
+0350,반려동물용품 판매,회원·재구매·정기배송,정기배송(구독) 상품 구성,loyal-agent,closer-agent
+0351,반려동물용품 판매,회원·재구매·정기배송,정기배송 해지 사유 분석·방어 제안,loyal-agent,closer-agent
+0352,반려동물용품 판매,회원·재구매·정기배송,반려동물 생일 쿠폰 운영,loyal-agent,closer-agent
+0353,반려동물용품 판매,회원·재구매·정기배송,휴면 고객 재활성화 캠페인,loyal-agent,closer-agent
+0354,반려동물용품 판매,회원·재구매·정기배송,리뷰·사진 후기 적립금 정책,loyal-agent,aegis-agent
+0355,반려동물용품 판매,회원·재구매·정기배송,친구 추천 프로그램 설계,loyal-agent,closer-agent
+0356,반려동물용품 판매,회원·재구매·정기배송,VIP 고객 전용 혜택 운영,loyal-agent,closer-agent
+0357,반려동물용품 판매,회원·재구매·정기배송,고객 세그먼트(견종·묘종·연령) 분류,loyal-agent,datawell-agent
+0358,반려동물용품 판매,회원·재구매·정기배송,카카오 알림톡·문자 마케팅 수신동의 관리,privacy-agent,loyal-agent
+0359,반려동물용품 판매,회원·재구매·정기배송,뉴스레터 기획·발송,spark-agent,loyal-agent
+0360,반려동물용품 판매,회원·재구매·정기배송,고객 커뮤니티(오픈채팅·카페) 운영,echo-agent,loyal-agent
+0361,반려동물용품 판매,회원·재구매·정기배송,재구매율·이탈률 월간 리포트,compass-agent,loyal-agent
+0362,반려동물용품 판매,회원·재구매·정기배송,샘플 동봉 전략으로 교차구매 유도,loyal-agent,closer-agent
+0363,반려동물용품 판매,회원·재구매·정기배송,장바구니 이탈 고객 리마인드,automaton-agent,loyal-agent
+0364,반려동물용품 판매,회원·재구매·정기배송,펫 프로필 등록 유도 이벤트,loyal-agent,closer-agent
+0365,반려동물용품 판매,회원·재구매·정기배송,구독 고객 배송 주기 변경 처리,ops-agent,loyal-agent
+0366,반려동물용품 판매,회원·재구매·정기배송,고객 만족도 설문 설계·분석,persona-agent,loyal-agent
+0367,반려동물용품 판매,마케팅·광고·프로모션,월간 프로모션 캘린더 작성,boost-agent,quill-agent
+0368,반려동물용품 판매,마케팅·광고·프로모션,네이버 검색광고 키워드 구성,boost-agent,beacon-agent
+0369,반려동물용품 판매,마케팅·광고·프로모션,쿠팡 상품광고 예산 배분,boost-agent,quill-agent
+0370,반려동물용품 판매,마케팅·광고·프로모션,메타(인스타그램·페이스북) 광고 소재 제작,frame-agent,quill-agent
+0371,반려동물용품 판매,마케팅·광고·프로모션,광고 문구 A/B 테스트 설계,boost-agent,quill-agent
+0372,반려동물용품 판매,마케팅·광고·프로모션,광고 ROAS 주간 분석,radar-agent,boost-agent
+0373,반려동물용품 판매,마케팅·광고·프로모션,리타게팅 광고 세팅,boost-agent,quill-agent
+0374,반려동물용품 판매,마케팅·광고·프로모션,라이브커머스 기획·대본,spark-agent,boost-agent
+0375,반려동물용품 판매,마케팅·광고·프로모션,체험단 모집·운영,boost-agent,aegis-agent
+0376,반려동물용품 판매,마케팅·광고·프로모션,신상품 런칭 프로모션 기획,boost-agent,quill-agent
+0377,반려동물용품 판매,마케팅·광고·프로모션,첫 구매 혜택 설계,magnet-agent,pricex-agent
+0378,반려동물용품 판매,마케팅·광고·프로모션,리드 마그넷(사료 선택 가이드·급여량 계산표) 제작,magnet-agent,spark-agent
+0379,반려동물용품 판매,마케팅·광고·프로모션,반려동물 행사·박람회 참가 기획,boost-agent,ops-agent
+0380,반려동물용품 판매,마케팅·광고·프로모션,제휴(동물병원·미용샵·애견카페) 공동 프로모션,boost-agent,quill-agent
+0381,반려동물용품 판매,마케팅·광고·프로모션,브랜드 콜라보 상품 기획,davinci-agent,boost-agent
+0382,반려동물용품 판매,마케팅·광고·프로모션,광고 랜딩페이지 전환율 개선,uxis-agent,boost-agent
+0383,반려동물용품 판매,마케팅·광고·프로모션,UTM·전환 추적 설정,datawell-agent,boost-agent
+0384,반려동물용품 판매,마케팅·광고·프로모션,광고비 월 예산 한도 관리,budget-agent,boost-agent
+0385,반려동물용품 판매,마케팅·광고·프로모션,바이럴 이벤트(사진 공모전 등) 기획,meme-agent,boost-agent
+0386,반려동물용품 판매,마케팅·광고·프로모션,프로모션 표시 문구 사전 검수,aegis-agent,boost-agent
+0387,반려동물용품 판매,마케팅·광고·프로모션,지역 노출(스마트플레이스·당근) 관리,local-agent,boost-agent
+0388,반려동물용품 판매,마케팅·광고·프로모션,블로그 정보성 콘텐츠 발행 계획,marketing-agent,spark-agent
+0389,반려동물용품 판매,SNS·영상·인플루언서,유튜브 채널 월간 콘텐츠 기획,spark-agent,radar-agent
+0390,반려동물용품 판매,SNS·영상·인플루언서,인스타그램 피드·릴스 발행 일정,stage-agent,spark-agent
+0391,반려동물용품 판매,SNS·영상·인플루언서,틱톡·쇼츠 숏폼 재단 배포,stage-agent,spark-agent
+0392,반려동물용품 판매,SNS·영상·인플루언서,반려동물 일상 밈 콘텐츠 기획,meme-agent,spark-agent
+0393,반려동물용품 판매,SNS·영상·인플루언서,첫 3초 훅·썸네일 문구 작성,flip-agent,spark-agent
+0394,반려동물용품 판매,SNS·영상·인플루언서,상품 언박싱 영상 제작,reel-agent,pulse-agent
+0395,반려동물용품 판매,SNS·영상·인플루언서,내레이션·BGM 제작,pulse-agent,reel-agent
+0396,반려동물용품 판매,SNS·영상·인플루언서,인플루언서 후보 발굴·검증,radar-agent,fraud-agent
+0397,반려동물용품 판매,SNS·영상·인플루언서,인플루언서 협찬 제안서 작성,closer-agent,quill-agent
+0398,반려동물용품 판매,SNS·영상·인플루언서,협찬 콘텐츠 표기·문구 검수,aegis-agent,stage-agent
+0399,반려동물용품 판매,SNS·영상·인플루언서,UGC(고객 사진·영상) 수집·재사용 동의 관리,privacy-agent,stage-agent
+0400,반려동물용품 판매,SNS·영상·인플루언서,댓글·DM 응대,echo-agent,closer-agent
+0401,반려동물용품 판매,SNS·영상·인플루언서,마스코트 캐릭터 콘텐츠 운영,mascot-agent,myth-agent
+0402,반려동물용품 판매,SNS·영상·인플루언서,브랜드 세계관·스토리 콘텐츠,myth-agent,spark-agent
+0403,반려동물용품 판매,SNS·영상·인플루언서,채널별 성과 주간 분석,radar-agent,stage-agent
+0404,반려동물용품 판매,SNS·영상·인플루언서,알고리즘·트렌드 변화 대응,signal-agent,stage-agent
+0405,반려동물용품 판매,SNS·영상·인플루언서,코드 기반 상품 소개 영상 렌더,remotion-video,human-edit
+0406,반려동물용품 판매,SNS·영상·인플루언서,영상 편집 'AI 티' 제거 검수,human-edit,reel-agent
+0407,반려동물용품 판매,B2B·도매·제휴 판매,동물병원 납품 제안서 작성,closer-agent,nego-agent
+0408,반려동물용품 판매,B2B·도매·제휴 판매,반려동물 미용샵 납품 제안,closer-agent,nego-agent
+0409,반려동물용품 판매,B2B·도매·제휴 판매,애견카페·펫호텔 소모품 납품 제안,closer-agent,nego-agent
+0410,반려동물용품 판매,B2B·도매·제휴 판매,펫샵·오프라인 소매점 입점 제안,closer-agent,nego-agent
+0411,반려동물용품 판매,B2B·도매·제휴 판매,기업 복지몰·단체 선물 제안,closer-agent,nego-agent
+0412,반려동물용품 판매,B2B·도매·제휴 판매,도매 거래처 신용·결제조건 확인,closer-agent,fraud-agent
+0413,반려동물용품 판매,B2B·도매·제휴 판매,B2B 견적서·거래명세서 작성,closer-agent,ledger-agent
+0414,반려동물용품 판매,B2B·도매·제휴 판매,도매 계약서 조건 검토,lex-agent,closer-agent
+0415,반려동물용품 판매,B2B·도매·제휴 판매,거래처별 납품 일정 관리,ops-agent,closer-agent
+0416,반려동물용품 판매,B2B·도매·제휴 판매,거래처 재주문 주기 관리,loyal-agent,closer-agent
+0417,반려동물용품 판매,B2B·도매·제휴 판매,공동구매 운영자 제휴,closer-agent,boost-agent
+0418,반려동물용품 판매,B2B·도매·제휴 판매,해외 바이어 문의 응대,global-agent,closer-agent
+0419,반려동물용품 판매,B2B·도매·제휴 판매,B2B 미수금 관리,ledger-agent,debtor-agent
+0420,반려동물용품 판매,B2B·도매·제휴 판매,거래처 협상 전략 수립,nego-agent,unit-agent
+0421,반려동물용품 판매,PB·자체상품 개발,자체 브랜드(PB) 카테고리 선정,blue-agent,carto-agent
+0422,반려동물용품 판매,PB·자체상품 개발,고객이 해결하려는 과업(JTBD) 인터뷰,jobs-agent,persona-agent
+0423,반려동물용품 판매,PB·자체상품 개발,PB 상품 콘셉트 3안 도출,davinci-agent,jobs-agent
+0424,반려동물용품 판매,PB·자체상품 개발,PB 상품명·슬로건 작성,namer-agent,myth-agent
+0425,반려동물용품 판매,PB·자체상품 개발,PB 패키지 디자인 방향 설정,sense-agent,frame-agent
+0426,반려동물용품 판매,PB·자체상품 개발,OEM 제조사 탐색·비교,ops-agent,carto-agent
+0427,반려동물용품 판매,PB·자체상품 개발,OEM 계약 조건 검토,lex-agent,nego-agent
+0428,반려동물용품 판매,PB·자체상품 개발,PB 원가 구조 분해,prime-agent,unit-agent
+0429,반려동물용품 판매,PB·자체상품 개발,품질·가격 모순 해결안 도출,triz-agent,prime-agent
+0430,반려동물용품 판매,PB·자체상품 개발,시제품 고객 테스트 설계,persona-agent,jobs-agent
+0431,반려동물용품 판매,PB·자체상품 개발,PB 사료·간식 성분 등록·표시 준비,aegis-agent,lex-agent
+0432,반려동물용품 판매,PB·자체상품 개발,상표 출원 검토 질문지 작성,lex-agent,namer-agent
+0433,반려동물용품 판매,PB·자체상품 개발,PB 런칭 로드맵,moonshot-agent,ops-agent
+0434,반려동물용품 판매,PB·자체상품 개발,PB 마스코트 활용 기획,mascot-agent,davinci-agent
+0435,반려동물용품 판매,PB·자체상품 개발,PB 실패 시나리오 점검,devil-agent,bias-agent
+0436,반려동물용품 판매,시장·트렌드·경쟁 분석,펫푸드 온라인 시장 분기 트렌드 정리,radar-agent,signal-agent
+0437,반려동물용품 판매,시장·트렌드·경쟁 분석,경쟁 브랜드 신상품 모니터링,radar-agent,carto-agent
+0438,반려동물용품 판매,시장·트렌드·경쟁 분석,경쟁사 가격·프로모션 지도 작성,carto-agent,radar-agent
+0439,반려동물용품 판매,시장·트렌드·경쟁 분석,반려인 커뮤니티 신조어·불만 수집,signal-agent,echo-agent
+0440,반려동물용품 판매,시장·트렌드·경쟁 분석,검색량 상승 키워드 발굴,signal-agent,beacon-agent
+0441,반려동물용품 판매,시장·트렌드·경쟁 분석,성공 경쟁 상품 상세페이지 역설계,reverse-agent,spark-agent
+0442,반려동물용품 판매,시장·트렌드·경쟁 분석,빈 시장(미충족 수요) 탐색,blue-agent,carto-agent
+0443,반려동물용품 판매,시장·트렌드·경쟁 분석,시니어 펫·고양이 시장 기회 검토,blue-agent,oracle-agent
+0444,반려동물용품 판매,시장·트렌드·경쟁 분석,규제 변화 2차 효과 시나리오,oracle-agent,aegis-agent
+0445,반려동물용품 판매,시장·트렌드·경쟁 분석,판매 데이터 대시보드 지표 설계,compass-agent,datawell-agent
+0446,반려동물용품 판매,시장·트렌드·경쟁 분석,고객 구매 여정 체험 점검,ghost-agent,uxis-agent
+0447,반려동물용품 판매,시장·트렌드·경쟁 분석,가상 고객 반응 시뮬레이션,persona-agent,jobs-agent
+0448,반려동물용품 판매,리스크·보안·위기,가품·짝퉁 유통 여부 점검,fraud-agent,aegis-agent
+0449,반려동물용품 판매,리스크·보안·위기,허위 주문·리셀러 패턴 탐지,fraud-agent,crisis-agent
+0450,반려동물용품 판매,리스크·보안·위기,결제 사기·도용 카드 의심 주문 점검,fraud-agent,crisis-agent
+0451,반려동물용품 판매,리스크·보안·위기,리뷰 조작 의심 탐지,fraud-agent,crisis-agent
+0452,반려동물용품 판매,리스크·보안·위기,고객 정보 접근 권한 점검,privacy-agent,sentinel-agent
+0453,반려동물용품 판매,리스크·보안·위기,제품 안전 사고 발생 시 30분 대응 매뉴얼,crisis-agent,aegis-agent
+0454,반려동물용품 판매,리스크·보안·위기,리콜 실행 절차 준비,crisis-agent,ops-agent
+0455,반려동물용품 판매,리스크·보안·위기,쇼핑몰 데이터 백업·복구 점검,ark-agent,sentinel-agent
+0456,반려동물용품 판매,리스크·보안·위기,공급처 단일 의존 리스크 점검,runway-agent,ops-agent
+0457,반려동물용품 판매,리스크·보안·위기,제조물 책임 보험 검토,shield-agent,lex-agent
+0458,반려동물용품 판매,재무·세무·정산,채널별 매출 장부 기장,ledger-agent,taxon-agent
+0459,반려동물용품 판매,재무·세무·정산,매입 세금계산서 수취·대조,ledger-agent,taxon-agent
+0460,반려동물용품 판매,재무·세무·정산,부가세 신고 자료 준비,taxon-agent,ledger-agent
+0461,반려동물용품 판매,재무·세무·정산,카드·PG 수수료 정산 대조,ledger-agent,taxon-agent
+0462,반려동물용품 판매,재무·세무·정산,월간 손익계산,ledger-agent,treasury-agent
+0463,반려동물용품 판매,재무·세무·정산,현금흐름 월말 예측,flow-agent,treasury-agent
+0464,반려동물용품 판매,재무·세무·정산,재고 자산 평가,vault-agent,ledger-agent
+0465,반려동물용품 판매,재무·세무·정산,광고비·마케팅비 예산 집행 관리,budget-agent,ledger-agent
+0466,반려동물용품 판매,재무·세무·정산,정부 지원사업(판로·수출 바우처) 탐색,grant-agent,money
+0467,반려동물용품 판매,재무·세무·정산,사업자 대출·정책자금 비교,debtor-agent,money
+0468,반려동물용품 판매,시즌·기념일 판매 기획,설 선물세트 기획,boost-agent,spark-agent
+0469,반려동물용품 판매,시즌·기념일 판매 기획,추석 선물세트 기획,boost-agent,spark-agent
+0470,반려동물용품 판매,시즌·기념일 판매 기획,여름 쿨매트·쿨링 용품 기획전,boost-agent,spark-agent
+0471,반려동물용품 판매,시즌·기념일 판매 기획,장마철 배변·탈취 용품 기획전,boost-agent,spark-agent
+0472,반려동물용품 판매,시즌·기념일 판매 기획,겨울 방한 의류·하우스 기획전,boost-agent,spark-agent
+0473,반려동물용품 판매,시즌·기념일 판매 기획,봄 산책·나들이 용품 기획전,boost-agent,spark-agent
+0474,반려동물용품 판매,시즌·기념일 판매 기획,진드기 시즌 산책 후 관리 용품 기획전(의약품 표현 금지),boost-agent,aegis-agent
+0475,반려동물용품 판매,시즌·기념일 판매 기획,블랙프라이데이 할인 기획,boost-agent,pricex-agent
+0476,반려동물용품 판매,시즌·기념일 판매 기획,연말 크리스마스 펫 선물 기획,boost-agent,spark-agent
+0477,반려동물용품 판매,시즌·기념일 판매 기획,'개의 날'·'고양이의 날' 기념 이벤트,boost-agent,spark-agent
+0478,반려동물용품 판매,시즌·기념일 판매 기획,신학기·이사철 이동장·하우스 수요 대응,boost-agent,spark-agent
+0479,반려동물용품 판매,시즌·기념일 판매 기획,휴가철 펫호텔·이동 용품 기획전,boost-agent,spark-agent
+0480,반려동물용품 판매,시즌·기념일 판매 기획,연간 시즌 매출 회고,radar-agent,boost-agent
+0481,반려동물용품 판매,해외 수입·수출,해외 인기 펫 브랜드 수입 가능성 검토,global-agent,lex-agent
+0482,반려동물용품 판매,해외 수입·수출,해외 판매(역직구) 채널 검토,global-agent,lex-agent
+0483,반려동물용품 판매,해외 수입·수출,수출 대상국 사료 규제 조사,global-agent,lex-agent
+0484,반려동물용품 판매,해외 수입·수출,해외 배송·통관 비용 계산,global-agent,unit-agent
+0485,반려동물용품 판매,해외 수입·수출,해외 공급처 결제·환리스크 관리,global-agent,treasury-agent
+0486,반려동물용품 판매,해외 수입·수출,해외 경쟁 지도 작성,carto-agent,global-agent
+0487,반려동물용품 판매,운영 관리·자동화,주간 판매 운영 회의 안건 정리,ops-agent,chief-agent
+0488,반려동물용품 판매,운영 관리·자동화,판매 운영 매뉴얼(SOP) 작성,legacy-agent,ops-agent
+0489,반려동물용품 판매,운영 관리·자동화,신규 직원 판매·CS 교육,talent-agent,learn-agent
+0490,반려동물용품 판매,운영 관리·자동화,주문 수집 자동화(채널 통합),automaton-agent,weaver-agent
+0491,반려동물용품 판매,운영 관리·자동화,송장 출력·등록 자동화,ops-agent,automaton-agent
+0492,반려동물용품 판매,운영 관리·자동화,재고 연동(채널 간 품절 동기화),weaver-agent,ops-agent
+0493,반려동물용품 판매,운영 관리·자동화,매출 데이터 파이프라인 구축,datawell-agent,weaver-agent
+0494,반려동물용품 판매,운영 관리·자동화,판매 KPI(북극성 지표) 설계,compass-agent,ops-agent
+0495,반려동물용품 판매,운영 관리·자동화,업무 자동화 ROI 계산,automaton-agent,lever-agent
+0496,반려동물용품 판매,운영 관리·자동화,외주·파트너 활용 구조 설계,lever-agent,ops-agent
+0497,홈페이지 제작 판매,제작 서비스 상품 구성,기업·브랜드 홈페이지 패키지 구성·가격표 작성,pricex-agent,unit-agent
+0498,홈페이지 제작 판매,제작 서비스 상품 구성,기업·브랜드 홈페이지 포트폴리오 샘플 제작,swag,uxis-agent
+0499,홈페이지 제작 판매,제작 서비스 상품 구성,기업·브랜드 홈페이지 판매 페이지 카피 작성,quill-agent,spark-agent
+0500,홈페이지 제작 판매,제작 서비스 상품 구성,기업·브랜드 홈페이지 견적 산정 기준표(작업 범위·공수) 작성,forge,unit-agent
+0501,홈페이지 제작 판매,제작 서비스 상품 구성,쇼핑몰(자사몰) 패키지 구성·가격표 작성,pricex-agent,unit-agent
+0502,홈페이지 제작 판매,제작 서비스 상품 구성,쇼핑몰(자사몰) 포트폴리오 샘플 제작,swag,uxis-agent
+0503,홈페이지 제작 판매,제작 서비스 상품 구성,쇼핑몰(자사몰) 판매 페이지 카피 작성,quill-agent,spark-agent
+0504,홈페이지 제작 판매,제작 서비스 상품 구성,쇼핑몰(자사몰) 견적 산정 기준표(작업 범위·공수) 작성,forge,unit-agent
+0505,홈페이지 제작 판매,제작 서비스 상품 구성,랜딩페이지 패키지 구성·가격표 작성,pricex-agent,unit-agent
+0506,홈페이지 제작 판매,제작 서비스 상품 구성,랜딩페이지 포트폴리오 샘플 제작,swag,uxis-agent
+0507,홈페이지 제작 판매,제작 서비스 상품 구성,랜딩페이지 판매 페이지 카피 작성,quill-agent,spark-agent
+0508,홈페이지 제작 판매,제작 서비스 상품 구성,랜딩페이지 견적 산정 기준표(작업 범위·공수) 작성,forge,unit-agent
+0509,홈페이지 제작 판매,제작 서비스 상품 구성,예약·상담 사이트 패키지 구성·가격표 작성,pricex-agent,unit-agent
+0510,홈페이지 제작 판매,제작 서비스 상품 구성,예약·상담 사이트 포트폴리오 샘플 제작,swag,uxis-agent
+0511,홈페이지 제작 판매,제작 서비스 상품 구성,예약·상담 사이트 판매 페이지 카피 작성,quill-agent,spark-agent
+0512,홈페이지 제작 판매,제작 서비스 상품 구성,예약·상담 사이트 견적 산정 기준표(작업 범위·공수) 작성,forge,unit-agent
+0513,홈페이지 제작 판매,제작 서비스 상품 구성,포트폴리오 사이트 패키지 구성·가격표 작성,pricex-agent,unit-agent
+0514,홈페이지 제작 판매,제작 서비스 상품 구성,포트폴리오 사이트 포트폴리오 샘플 제작,swag,uxis-agent
+0515,홈페이지 제작 판매,제작 서비스 상품 구성,포트폴리오 사이트 판매 페이지 카피 작성,quill-agent,spark-agent
+0516,홈페이지 제작 판매,제작 서비스 상품 구성,포트폴리오 사이트 견적 산정 기준표(작업 범위·공수) 작성,forge,unit-agent
+0517,홈페이지 제작 판매,제작 서비스 상품 구성,동물병원 홈페이지 패키지 구성·가격표 작성,pricex-agent,unit-agent
+0518,홈페이지 제작 판매,제작 서비스 상품 구성,동물병원 홈페이지 포트폴리오 샘플 제작,swag,uxis-agent
+0519,홈페이지 제작 판매,제작 서비스 상품 구성,동물병원 홈페이지 판매 페이지 카피 작성,quill-agent,spark-agent
+0520,홈페이지 제작 판매,제작 서비스 상품 구성,동물병원 홈페이지 견적 산정 기준표(작업 범위·공수) 작성,forge,unit-agent
+0521,홈페이지 제작 판매,제작 서비스 상품 구성,펫샵·애견카페 홈페이지 패키지 구성·가격표 작성,pricex-agent,unit-agent
+0522,홈페이지 제작 판매,제작 서비스 상품 구성,펫샵·애견카페 홈페이지 포트폴리오 샘플 제작,swag,uxis-agent
+0523,홈페이지 제작 판매,제작 서비스 상품 구성,펫샵·애견카페 홈페이지 판매 페이지 카피 작성,quill-agent,spark-agent
+0524,홈페이지 제작 판매,제작 서비스 상품 구성,펫샵·애견카페 홈페이지 견적 산정 기준표(작업 범위·공수) 작성,forge,unit-agent
+0525,홈페이지 제작 판매,제작 서비스 상품 구성,미용샵 예약 사이트 패키지 구성·가격표 작성,pricex-agent,unit-agent
+0526,홈페이지 제작 판매,제작 서비스 상품 구성,미용샵 예약 사이트 포트폴리오 샘플 제작,swag,uxis-agent
+0527,홈페이지 제작 판매,제작 서비스 상품 구성,미용샵 예약 사이트 판매 페이지 카피 작성,quill-agent,spark-agent
+0528,홈페이지 제작 판매,제작 서비스 상품 구성,미용샵 예약 사이트 견적 산정 기준표(작업 범위·공수) 작성,forge,unit-agent
+0529,홈페이지 제작 판매,제작 서비스 상품 구성,기존 사이트 리뉴얼 패키지 구성·가격표 작성,pricex-agent,unit-agent
+0530,홈페이지 제작 판매,제작 서비스 상품 구성,기존 사이트 리뉴얼 포트폴리오 샘플 제작,swag,uxis-agent
+0531,홈페이지 제작 판매,제작 서비스 상품 구성,기존 사이트 리뉴얼 판매 페이지 카피 작성,quill-agent,spark-agent
+0532,홈페이지 제작 판매,제작 서비스 상품 구성,기존 사이트 리뉴얼 견적 산정 기준표(작업 범위·공수) 작성,forge,unit-agent
+0533,홈페이지 제작 판매,제작 서비스 상품 구성,유지보수 월 구독 패키지 구성·가격표 작성,pricex-agent,unit-agent
+0534,홈페이지 제작 판매,제작 서비스 상품 구성,유지보수 월 구독 포트폴리오 샘플 제작,swag,uxis-agent
+0535,홈페이지 제작 판매,제작 서비스 상품 구성,유지보수 월 구독 판매 페이지 카피 작성,quill-agent,spark-agent
+0536,홈페이지 제작 판매,제작 서비스 상품 구성,유지보수 월 구독 견적 산정 기준표(작업 범위·공수) 작성,forge,unit-agent
+0537,홈페이지 제작 판매,제작 서비스 상품 구성,SEO·검색 노출 패키지 패키지 구성·가격표 작성,pricex-agent,unit-agent
+0538,홈페이지 제작 판매,제작 서비스 상품 구성,SEO·검색 노출 패키지 포트폴리오 샘플 제작,swag,uxis-agent
+0539,홈페이지 제작 판매,제작 서비스 상품 구성,SEO·검색 노출 패키지 판매 페이지 카피 작성,quill-agent,spark-agent
+0540,홈페이지 제작 판매,제작 서비스 상품 구성,SEO·검색 노출 패키지 견적 산정 기준표(작업 범위·공수) 작성,forge,unit-agent
+0541,홈페이지 제작 판매,제작 서비스 상품 구성,호스팅·도메인 대행 패키지 구성·가격표 작성,pricex-agent,unit-agent
+0542,홈페이지 제작 판매,제작 서비스 상품 구성,호스팅·도메인 대행 포트폴리오 샘플 제작,swag,uxis-agent
+0543,홈페이지 제작 판매,제작 서비스 상품 구성,호스팅·도메인 대행 판매 페이지 카피 작성,quill-agent,spark-agent
+0544,홈페이지 제작 판매,제작 서비스 상품 구성,호스팅·도메인 대행 견적 산정 기준표(작업 범위·공수) 작성,forge,unit-agent
+0545,홈페이지 제작 판매,리드 발굴·영업,타깃 업종(펫 업종·소상공인·스타트업) 우선순위 선정,carto-agent,jobs-agent
+0546,홈페이지 제작 판매,리드 발굴·영업,노후 홈페이지 보유 업체 리스트업,closer-agent,radar-agent
+0547,홈페이지 제작 판매,리드 발굴·영업,무료 홈페이지 진단 리포트(리드 마그넷) 설계,magnet-agent,closer-agent
+0548,홈페이지 제작 판매,리드 발굴·영업,무료 진단 신청 랜딩페이지 제작,swag,uxis-agent
+0549,홈페이지 제작 판매,리드 발굴·영업,콜드 메일·DM 제안 문안 작성,closer-agent,quill-agent
+0550,홈페이지 제작 판매,리드 발굴·영업,제안 발송 전 수신 동의·광고성 정보 표기 점검,aegis-agent,privacy-agent
+0551,홈페이지 제작 판매,리드 발굴·영업,지역 소상공인 대상 노출(스마트플레이스·당근),local-agent,magnet-agent
+0552,홈페이지 제작 판매,리드 발굴·영업,외주 플랫폼(크몽·숨고·위시켓) 프로필 운영,closer-agent,quill-agent
+0553,홈페이지 제작 판매,리드 발굴·영업,외주 플랫폼 서비스 상품 등록,closer-agent,pricex-agent
+0554,홈페이지 제작 판매,리드 발굴·영업,외주 플랫폼 문의 응대,closer-agent,echo-agent
+0555,홈페이지 제작 판매,리드 발굴·영업,지인·기존 고객 소개 프로그램,loyal-agent,closer-agent
+0556,홈페이지 제작 판매,리드 발굴·영업,반려동물용품 판매 고객에게 홈페이지 제작 교차 제안,closer-agent,loyal-agent
+0557,홈페이지 제작 판매,리드 발굴·영업,동물병원·펫 업종 협회 제휴 제안,closer-agent,nego-agent
+0558,홈페이지 제작 판매,리드 발굴·영업,웨비나·무료 강의로 리드 확보,magnet-agent,learn-agent
+0559,홈페이지 제작 판매,리드 발굴·영업,제작 사례(케이스 스터디) 콘텐츠 발행,spark-agent,marketing-agent
+0560,홈페이지 제작 판매,리드 발굴·영업,리드 점수·우선순위 기준 설정,closer-agent,compass-agent
+0561,홈페이지 제작 판매,리드 발굴·영업,리드 CRM 파이프라인 관리,magnet-agent,closer-agent
+0562,홈페이지 제작 판매,리드 발굴·영업,후속 연락(팔로업) 시퀀스 운영,closer-agent,automaton-agent
+0563,홈페이지 제작 판매,리드 발굴·영업,영업 실패 사유 분석,closer-agent,bias-agent
+0564,홈페이지 제작 판매,상담·요구사항·견적·제안,첫 상담 질문지(목적·예산·일정·참고 사이트) 작성,closer-agent,forge
+0565,홈페이지 제작 판매,상담·요구사항·견적·제안,상담 미팅 진행·회의록 작성,closer-agent,forge
+0566,홈페이지 제작 판매,상담·요구사항·견적·제안,고객 업종·경쟁사 사이트 사전 조사,radar-agent,closer-agent
+0567,홈페이지 제작 판매,상담·요구사항·견적·제안,요구사항 정의서 작성,forge,uxis-agent
+0568,홈페이지 제작 판매,상담·요구사항·견적·제안,기능 범위(MVP·추가 옵션) 구분,forge,closer-agent
+0569,홈페이지 제작 판매,상담·요구사항·견적·제안,페이지 수·기능별 공수 산정,forge,unit-agent
+0570,홈페이지 제작 판매,상담·요구사항·견적·제안,견적서 작성,closer-agent,unit-agent
+0571,홈페이지 제작 판매,상담·요구사항·견적·제안,제안서 작성(구성·일정·가격·사례),closer-agent,quill-agent
+0572,홈페이지 제작 판매,상담·요구사항·견적·제안,제안 발표 자료 정리,closer-agent,frame-agent
+0573,홈페이지 제작 판매,상담·요구사항·견적·제안,예산 부족 고객 단계별 제작안 제시,closer-agent,pricex-agent
+0574,홈페이지 제작 판매,상담·요구사항·견적·제안,가격 협상 대응 전략,nego-agent,unit-agent
+0575,홈페이지 제작 판매,상담·요구사항·견적·제안,경쟁 업체 대비 차별점 정리,carto-agent,closer-agent
+0576,홈페이지 제작 판매,상담·요구사항·견적·제안,고객 반론(비싸다·빌더로 하면 된다) 응답 정리,closer-agent,forge
+0577,홈페이지 제작 판매,상담·요구사항·견적·제안,수주 확률·우선순위 판단,closer-agent,devil-agent
+0578,홈페이지 제작 판매,상담·요구사항·견적·제안,제작 불가·범위 밖 요청 정중한 거절 문안,closer-agent,forge
+0579,홈페이지 제작 판매,상담·요구사항·견적·제안,결정 지연 고객 후속 연락,closer-agent,forge
+0580,홈페이지 제작 판매,계약·법무,제작 계약서 표준 양식 작성(정보시스템 개발구축 표준계약서 참고),lex-agent,closer-agent
+0581,홈페이지 제작 판매,계약·법무,작업 명세서(SOW) 작성,lex-agent,forge
+0582,홈페이지 제작 판매,계약·법무,저작권 귀속 조항 정리,lex-agent,closer-agent
+0583,홈페이지 제작 판매,계약·법무,소스코드 인도 범위 조항 정리,lex-agent,closer-agent
+0584,홈페이지 제작 판매,계약·법무,하자보수 기간(검수 후 1년 이내 등)·범위·응답 시간 조항 정리,lex-agent,closer-agent
+0585,홈페이지 제작 판매,계약·법무,무상 수정 횟수·추가 수정 유상 기준 조항,lex-agent,closer-agent
+0586,홈페이지 제작 판매,계약·법무,선금·중도금·잔금 지급 조건 설정,lex-agent,flow-agent
+0587,홈페이지 제작 판매,계약·법무,납기 지연·고객 자료 지연 책임 조항,lex-agent,closer-agent
+0588,홈페이지 제작 판매,계약·법무,검수 기준·검수 기간 조항,lex-agent,closer-agent
+0589,홈페이지 제작 판매,계약·법무,계약 해지·환불 조항,lex-agent,closer-agent
+0590,홈페이지 제작 판매,계약·법무,외부 라이선스(폰트·이미지·플러그인) 고지 조항,lex-agent,closer-agent
+0591,홈페이지 제작 판매,계약·법무,개인정보 처리 위탁 조항(회원·주문 데이터 다루는 경우),privacy-agent,lex-agent
+0592,홈페이지 제작 판매,계약·법무,유지보수 별도 계약서 작성,lex-agent,closer-agent
+0593,홈페이지 제작 판매,계약·법무,하도급·외주 개발자 계약 검토,lex-agent,closer-agent
+0594,홈페이지 제작 판매,계약·법무,전자계약 발송 준비(발송은 대표님 승인 후),closer-agent,lex-agent
+0595,홈페이지 제작 판매,계약·법무,분쟁 발생 시 대응 절차 정리,lex-agent,crisis-agent
+0596,홈페이지 제작 판매,기획·설계,킥오프 미팅 진행·일정 공유,ops-agent,forge
+0597,홈페이지 제작 판매,기획·설계,고객 자료(로고·사진·문구) 수집 체크리스트,ops-agent,uxis-agent
+0598,홈페이지 제작 판매,기획·설계,사이트맵(IA) 설계,uxis-agent,forge
+0599,홈페이지 제작 판매,기획·설계,사용자 흐름(문의·예약·구매) 설계,uxis-agent,forge
+0600,홈페이지 제작 판매,기획·설계,와이어프레임 작성,uxis-agent,forge
+0601,홈페이지 제작 판매,기획·설계,모바일 우선 화면 구조 설계,uxis-agent,forge
+0602,홈페이지 제작 판매,기획·설계,콘텐츠 작성 가이드 제공,quill-agent,uxis-agent
+0603,홈페이지 제작 판매,기획·설계,페이지별 카피 작성 대행,quill-agent,spark-agent
+0604,홈페이지 제작 판매,기획·설계,기술 스택(빌더·코딩·CMS) 결정,forge,swag
+0605,홈페이지 제작 판매,기획·설계,호스팅·도메인 구성 설계,forge,swag
+0606,홈페이지 제작 판매,기획·설계,외부 연동(결제·예약·지도·알림톡) 설계,weaver-agent,forge
+0607,홈페이지 제작 판매,기획·설계,데이터 구조(DB) 설계,forge,datawell-agent
+0608,홈페이지 제작 판매,기획·설계,SEO 기본 구조(URL·메타·사이트맵) 설계,beacon-agent,forge
+0609,홈페이지 제작 판매,기획·설계,접근성 기준 반영 계획,uxis-agent,forge
+0610,홈페이지 제작 판매,기획·설계,기획안 고객 확인·승인 받기,closer-agent,uxis-agent
+0611,홈페이지 제작 판매,디자인,무드보드·디자인 방향 3안 제시,sense-agent,frame-agent
+0612,홈페이지 제작 판매,디자인,컬러·타이포 가이드 정리,sense-agent,uxis-agent
+0613,홈페이지 제작 판매,디자인,메인 페이지 시안 제작,uxis-agent,sense-agent
+0614,홈페이지 제작 판매,디자인,서브 페이지 시안 제작,uxis-agent,sense-agent
+0615,홈페이지 제작 판매,디자인,모바일 시안 제작,uxis-agent,sense-agent
+0616,홈페이지 제작 판매,디자인,배너·아이콘·이미지 제작,frame-agent,sense-agent
+0617,홈페이지 제작 판매,디자인,브랜드 캐릭터·마스코트 적용,mascot-agent,frame-agent
+0618,홈페이지 제작 판매,디자인,시안 피드백 수렴·수정 관리,uxis-agent,closer-agent
+0619,홈페이지 제작 판매,디자인,수정 횟수 초과 시 추가 비용 안내,closer-agent,lex-agent
+0620,홈페이지 제작 판매,디자인,이미지·폰트 라이선스 확인,lex-agent,frame-agent
+0621,홈페이지 제작 판매,디자인,최종 디자인 확정·승인 기록,ops-agent,uxis-agent
+0622,홈페이지 제작 판매,개발·구현,개발 환경·저장소(GitHub) 세팅,swag,forge
+0623,홈페이지 제작 판매,개발·구현,퍼블리싱(HTML·CSS) 구현,swag,forge
+0624,홈페이지 제작 판매,개발·구현,반응형 화면 구현,swag,forge
+0625,홈페이지 제작 판매,개발·구현,CMS·관리자 페이지 구현,swag,forge
+0626,홈페이지 제작 판매,개발·구현,게시판·공지 기능 구현,swag,forge
+0627,홈페이지 제작 판매,개발·구현,문의·상담 폼 구현,swag,privacy-agent
+0628,홈페이지 제작 판매,개발·구현,예약 기능 구현,swag,weaver-agent
+0629,홈페이지 제작 판매,개발·구현,쇼핑몰 상품·장바구니·주문 기능 구현,swag,forge
+0630,홈페이지 제작 판매,개발·구현,PG 결제 연동(테스트 모드로 검증),weaver-agent,swag
+0631,홈페이지 제작 판매,개발·구현,회원가입·로그인 구현,swag,sentinel-agent
+0632,홈페이지 제작 판매,개발·구현,카카오·네이버 소셜 로그인 연동,weaver-agent,swag
+0633,홈페이지 제작 판매,개발·구현,지도·SNS·채널톡 연동,weaver-agent,swag
+0634,홈페이지 제작 판매,개발·구현,알림톡·문자 발송 연동,weaver-agent,swag
+0635,홈페이지 제작 판매,개발·구현,검색엔진 등록(서치어드바이저·서치콘솔),beacon-agent,swag
+0636,홈페이지 제작 판매,개발·구현,메타태그·OG 이미지 설정,beacon-agent,swag
+0637,홈페이지 제작 판매,개발·구현,분석 도구(GA4·전환 추적) 설치,datawell-agent,swag
+0638,홈페이지 제작 판매,개발·구현,페이지 속도 최적화,swag,forge
+0639,홈페이지 제작 판매,개발·구현,이미지 최적화·지연 로딩,swag,forge
+0640,홈페이지 제작 판매,개발·구현,개인정보처리방침·이용약관 페이지 게시,privacy-agent,lex-agent
+0641,홈페이지 제작 판매,개발·구현,쿠키·수집 동의 화면 구현,privacy-agent,swag
+0642,홈페이지 제작 판매,개발·구현,Vercel 배포 파이프라인 구성,forge,swag
+0643,홈페이지 제작 판매,개발·구현,코드 기반 소개 영상 제작(옵션),remotion-video,human-edit
+0644,홈페이지 제작 판매,QA·검수·보안,기능 테스트 시나리오 작성,tester-agent,sentinel-agent
+0645,홈페이지 제작 판매,QA·검수·보안,브라우저·기기별 호환성 테스트,tester-agent,sentinel-agent
+0646,홈페이지 제작 판매,QA·검수·보안,모바일 화면 깨짐 점검,tester-agent,sentinel-agent
+0647,홈페이지 제작 판매,QA·검수·보안,폼·결제·예약 E2E 테스트,tester-agent,sentinel-agent
+0648,홈페이지 제작 판매,QA·검수·보안,링크 깨짐·오타 점검,tester-agent,sentinel-agent
+0649,홈페이지 제작 판매,QA·검수·보안,접근성 점검,tester-agent,sentinel-agent
+0650,홈페이지 제작 판매,QA·검수·보안,속도·성능 측정,tester-agent,sentinel-agent
+0651,홈페이지 제작 판매,QA·검수·보안,SSL·보안 헤더 점검,sentinel-agent,forge
+0652,홈페이지 제작 판매,QA·검수·보안,관리자 계정 권한·비밀번호 정책 점검,sentinel-agent,privacy-agent
+0653,홈페이지 제작 판매,QA·검수·보안,개인정보 수집 항목 최소화 점검,privacy-agent,sentinel-agent
+0654,홈페이지 제작 판매,QA·검수·보안,고객 사용자 테스트(UAT) 진행,tester-agent,closer-agent
+0655,홈페이지 제작 판매,QA·검수·보안,검수 체크리스트 고객 서명 받기,closer-agent,lex-agent
+0656,홈페이지 제작 판매,QA·검수·보안,오픈 전 최종 점검 회의,forge,tester-agent
+0657,홈페이지 제작 판매,배포·납품·인수인계,도메인 연결·DNS 설정,swag,forge
+0658,홈페이지 제작 판매,배포·납품·인수인계,운영 서버 배포(대표님·고객 승인 후),ops-agent,forge
+0659,홈페이지 제작 판매,배포·납품·인수인계,오픈 공지·안내 문안 작성,quill-agent,closer-agent
+0660,홈페이지 제작 판매,배포·납품·인수인계,관리자 사용 매뉴얼 작성,legacy-agent,ops-agent
+0661,홈페이지 제작 판매,배포·납품·인수인계,관리자 교육 진행,learn-agent,ops-agent
+0662,홈페이지 제작 판매,배포·납품·인수인계,소스코드·계정 정보 인도,ops-agent,sentinel-agent
+0663,홈페이지 제작 판매,배포·납품·인수인계,납품 확인서 수령,ops-agent,lex-agent
+0664,홈페이지 제작 판매,배포·납품·인수인계,잔금 청구·세금계산서 발행,ledger-agent,ops-agent
+0665,홈페이지 제작 판매,배포·납품·인수인계,오픈 후 1주 안정화 모니터링,sentinel-agent,tester-agent
+0666,홈페이지 제작 판매,배포·납품·인수인계,프로젝트 회고·개선점 기록,legacy-agent,devil-agent
+0667,홈페이지 제작 판매,유지보수·운영·업셀,유지보수 요청 접수 창구 운영,ops-agent,closer-agent
+0668,홈페이지 제작 판매,유지보수·운영·업셀,요청 유형별(하자·수정·신규) 분류,ops-agent,closer-agent
+0669,홈페이지 제작 판매,유지보수·운영·업셀,무상 하자보수·유상 수정 구분 판단,ops-agent,lex-agent
+0670,홈페이지 제작 판매,유지보수·운영·업셀,월간 콘텐츠 업데이트 대행,ops-agent,closer-agent
+0671,홈페이지 제작 판매,유지보수·운영·업셀,서버·도메인 만료일 관리,ops-agent,automaton-agent
+0672,홈페이지 제작 판매,유지보수·운영·업셀,정기 백업·복구 테스트,ark-agent,sentinel-agent
+0673,홈페이지 제작 판매,유지보수·운영·업셀,보안 업데이트·취약점 점검,sentinel-agent,swag
+0674,홈페이지 제작 판매,유지보수·운영·업셀,장애 발생 시 대응,crisis-agent,swag
+0675,홈페이지 제작 판매,유지보수·운영·업셀,월간 방문·전환 리포트 제공,radar-agent,compass-agent
+0676,홈페이지 제작 판매,유지보수·운영·업셀,SEO 개선 제안,beacon-agent,closer-agent
+0677,홈페이지 제작 판매,유지보수·운영·업셀,기능 추가 견적 제안,closer-agent,forge
+0678,홈페이지 제작 판매,유지보수·운영·업셀,리뉴얼 시점 제안,closer-agent,oracle-agent
+0679,홈페이지 제작 판매,유지보수·운영·업셀,광고·마케팅 대행 교차 판매,closer-agent,boost-agent
+0680,홈페이지 제작 판매,유지보수·운영·업셀,반려동물용품 판매 기능(쇼핑몰) 추가 제안,closer-agent,davinci-agent
+0681,홈페이지 제작 판매,유지보수·운영·업셀,유지보수 해지 사유 분석,loyal-agent,closer-agent
+0682,홈페이지 제작 판매,유지보수·운영·업셀,고객 만족도 조사·후기 요청,loyal-agent,closer-agent
+0683,홈페이지 제작 판매,유지보수·운영·업셀,제작 사례 포트폴리오 게재 동의 받기,privacy-agent,closer-agent
+0684,홈페이지 제작 판매,제작 서비스 마케팅,홈페이지 제작 서비스 브랜드 포지셔닝 정리,myth-agent,carto-agent
+0685,홈페이지 제작 판매,제작 서비스 마케팅,서비스 소개 사이트 운영,marketing-agent,swag
+0686,홈페이지 제작 판매,제작 서비스 마케팅,업종별 제작 사례 페이지 발행,marketing-agent,spark-agent
+0687,홈페이지 제작 판매,제작 서비스 마케팅,'홈페이지 제작 비용' 등 검색 키워드 콘텐츠,beacon-agent,spark-agent
+0688,홈페이지 제작 판매,제작 서비스 마케팅,제작 과정 브이로그·숏폼,reel-agent,stage-agent
+0689,홈페이지 제작 판매,제작 서비스 마케팅,비포·애프터 비교 콘텐츠,frame-agent,spark-agent
+0690,홈페이지 제작 판매,제작 서비스 마케팅,고객 후기 수집·게시(동의 기반),loyal-agent,aegis-agent
+0691,홈페이지 제작 판매,제작 서비스 마케팅,광고 집행(검색·SNS),boost-agent,quill-agent
+0692,홈페이지 제작 판매,제작 서비스 마케팅,과장 표현(최저가·100% 보장) 검수,aegis-agent,quill-agent
+0693,홈페이지 제작 판매,제작 서비스 마케팅,서비스명·패키지명 작성,namer-agent,pricex-agent
+0694,홈페이지 제작 판매,프로젝트 관리·정산,프로젝트별 일정표(간트) 관리,ops-agent,chief-agent
+0695,홈페이지 제작 판매,프로젝트 관리·정산,진행 상황 주간 보고서 고객 발송 준비,ops-agent,chief-agent
+0696,홈페이지 제작 판매,프로젝트 관리·정산,고객 자료 지연 리마인드,ops-agent,closer-agent
+0697,홈페이지 제작 판매,프로젝트 관리·정산,동시 진행 프로젝트 자원 배분,ops-agent,lever-agent
+0698,홈페이지 제작 판매,프로젝트 관리·정산,외주 개발자·디자이너 관리,ops-agent,talent-agent
+0699,홈페이지 제작 판매,프로젝트 관리·정산,프로젝트별 공수·원가 집계,unit-agent,ops-agent
+0700,홈페이지 제작 판매,프로젝트 관리·정산,선금·중도금 입금 확인,ledger-agent,flow-agent
+0701,홈페이지 제작 판매,프로젝트 관리·정산,미수금 독촉 문안 작성,debtor-agent,closer-agent
+0702,홈페이지 제작 판매,프로젝트 관리·정산,프로젝트 수익성 리포트,unit-agent,treasury-agent
+0703,홈페이지 제작 판매,프로젝트 관리·정산,범위 초과(스코프 크립) 변경 요청서 관리,ops-agent,lex-agent
+0704,홈페이지 제작 판매,생산성·템플릿화,업종별 재사용 템플릿 라이브러리 구축,swag,legacy-agent
+0705,홈페이지 제작 판매,생산성·템플릿화,견적서·계약서 자동 생성,automaton-agent,lex-agent
+0706,홈페이지 제작 판매,생산성·템플릿화,문의 접수→CRM 등록 자동화,weaver-agent,automaton-agent
+0707,홈페이지 제작 판매,생산성·템플릿화,AI 에이전트 활용 제작 공정 표준화,prompter-agent,forge
+0708,홈페이지 제작 판매,생산성·템플릿화,제작 노하우 강의·템플릿 상품화,asset-agent,legacy-agent
+0709,홈페이지 제작 판매,생산성·템플릿화,제작 단가 10배 확장 구조 검토,atlas-agent,scale-agent
+0710,반려동물용품 판매,품목별 운영 관리,건식 사료 경쟁 상품 3종 비교표 작성,radar-agent,carto-agent
+0711,반려동물용품 판매,품목별 운영 관리,건식 사료 고객 리뷰 불만 키워드 분석,echo-agent,radar-agent
+0712,반려동물용품 판매,품목별 운영 관리,건식 사료 반품·불량률 원인 관리,ops-agent,ghost-agent
+0713,반려동물용품 판매,품목별 운영 관리,건식 사료 묶음·세트 구성 아이디어,davinci-agent,pricex-agent
+0714,반려동물용품 판매,품목별 운영 관리,건식 사료 반려동물 종·체급별 추천 가이드 작성,closer-agent,spark-agent
+0715,반려동물용품 판매,품목별 운영 관리,건식 사료 판매 실적·재고 회전 월간 점검,ops-agent,unit-agent
+0716,반려동물용품 판매,품목별 운영 관리,습식·화식 사료 경쟁 상품 3종 비교표 작성,radar-agent,carto-agent
+0717,반려동물용품 판매,품목별 운영 관리,습식·화식 사료 고객 리뷰 불만 키워드 분석,echo-agent,radar-agent
+0718,반려동물용품 판매,품목별 운영 관리,습식·화식 사료 반품·불량률 원인 관리,ops-agent,ghost-agent
+0719,반려동물용품 판매,품목별 운영 관리,습식·화식 사료 묶음·세트 구성 아이디어,davinci-agent,pricex-agent
+0720,반려동물용품 판매,품목별 운영 관리,습식·화식 사료 반려동물 종·체급별 추천 가이드 작성,closer-agent,spark-agent
+0721,반려동물용품 판매,품목별 운영 관리,습식·화식 사료 판매 실적·재고 회전 월간 점검,ops-agent,unit-agent
+0722,반려동물용품 판매,품목별 운영 관리,간식·트릿 경쟁 상품 3종 비교표 작성,radar-agent,carto-agent
+0723,반려동물용품 판매,품목별 운영 관리,간식·트릿 고객 리뷰 불만 키워드 분석,echo-agent,radar-agent
+0724,반려동물용품 판매,품목별 운영 관리,간식·트릿 반품·불량률 원인 관리,ops-agent,ghost-agent
+0725,반려동물용품 판매,품목별 운영 관리,간식·트릿 묶음·세트 구성 아이디어,davinci-agent,pricex-agent
+0726,반려동물용품 판매,품목별 운영 관리,간식·트릿 반려동물 종·체급별 추천 가이드 작성,closer-agent,spark-agent
+0727,반려동물용품 판매,품목별 운영 관리,간식·트릿 판매 실적·재고 회전 월간 점검,ops-agent,unit-agent
+0728,반려동물용품 판매,품목별 운영 관리,영양제 경쟁 상품 3종 비교표 작성,radar-agent,carto-agent
+0729,반려동물용품 판매,품목별 운영 관리,영양제 고객 리뷰 불만 키워드 분석,echo-agent,radar-agent
+0730,반려동물용품 판매,품목별 운영 관리,영양제 반품·불량률 원인 관리,ops-agent,ghost-agent
+0731,반려동물용품 판매,품목별 운영 관리,영양제 묶음·세트 구성 아이디어,davinci-agent,pricex-agent
+0732,반려동물용품 판매,품목별 운영 관리,영양제 반려동물 종·체급별 추천 가이드 작성,closer-agent,spark-agent
+0733,반려동물용품 판매,품목별 운영 관리,영양제 판매 실적·재고 회전 월간 점검,ops-agent,unit-agent
+0734,반려동물용품 판매,품목별 운영 관리,배변패드·배변용품 경쟁 상품 3종 비교표 작성,radar-agent,carto-agent
+0735,반려동물용품 판매,품목별 운영 관리,배변패드·배변용품 고객 리뷰 불만 키워드 분석,echo-agent,radar-agent
+0736,반려동물용품 판매,품목별 운영 관리,배변패드·배변용품 반품·불량률 원인 관리,ops-agent,ghost-agent
+0737,반려동물용품 판매,품목별 운영 관리,배변패드·배변용품 묶음·세트 구성 아이디어,davinci-agent,pricex-agent
+0738,반려동물용품 판매,품목별 운영 관리,배변패드·배변용품 반려동물 종·체급별 추천 가이드 작성,closer-agent,spark-agent
+0739,반려동물용품 판매,품목별 운영 관리,배변패드·배변용품 판매 실적·재고 회전 월간 점검,ops-agent,unit-agent
+0740,반려동물용품 판매,품목별 운영 관리,고양이 모래 경쟁 상품 3종 비교표 작성,radar-agent,carto-agent
+0741,반려동물용품 판매,품목별 운영 관리,고양이 모래 고객 리뷰 불만 키워드 분석,echo-agent,radar-agent
+0742,반려동물용품 판매,품목별 운영 관리,고양이 모래 반품·불량률 원인 관리,ops-agent,ghost-agent
+0743,반려동물용품 판매,품목별 운영 관리,고양이 모래 묶음·세트 구성 아이디어,davinci-agent,pricex-agent
+0744,반려동물용품 판매,품목별 운영 관리,고양이 모래 반려동물 종·체급별 추천 가이드 작성,closer-agent,spark-agent
+0745,반려동물용품 판매,품목별 운영 관리,고양이 모래 판매 실적·재고 회전 월간 점검,ops-agent,unit-agent
+0746,반려동물용품 판매,품목별 운영 관리,장난감 경쟁 상품 3종 비교표 작성,radar-agent,carto-agent
+0747,반려동물용품 판매,품목별 운영 관리,장난감 고객 리뷰 불만 키워드 분석,echo-agent,radar-agent
+0748,반려동물용품 판매,품목별 운영 관리,장난감 반품·불량률 원인 관리,ops-agent,ghost-agent
+0749,반려동물용품 판매,품목별 운영 관리,장난감 묶음·세트 구성 아이디어,davinci-agent,pricex-agent
+0750,반려동물용품 판매,품목별 운영 관리,장난감 반려동물 종·체급별 추천 가이드 작성,closer-agent,spark-agent
+0751,반려동물용품 판매,품목별 운영 관리,장난감 판매 실적·재고 회전 월간 점검,ops-agent,unit-agent
+0752,반려동물용품 판매,품목별 운영 관리,의류·액세서리 경쟁 상품 3종 비교표 작성,radar-agent,carto-agent
+0753,반려동물용품 판매,품목별 운영 관리,의류·액세서리 고객 리뷰 불만 키워드 분석,echo-agent,radar-agent
+0754,반려동물용품 판매,품목별 운영 관리,의류·액세서리 반품·불량률 원인 관리,ops-agent,ghost-agent
+0755,반려동물용품 판매,품목별 운영 관리,의류·액세서리 묶음·세트 구성 아이디어,davinci-agent,pricex-agent
+0756,반려동물용품 판매,품목별 운영 관리,의류·액세서리 반려동물 종·체급별 추천 가이드 작성,closer-agent,spark-agent
+0757,반려동물용품 판매,품목별 운영 관리,의류·액세서리 판매 실적·재고 회전 월간 점검,ops-agent,unit-agent
+0758,반려동물용품 판매,품목별 운영 관리,하네스·리드줄·목줄 경쟁 상품 3종 비교표 작성,radar-agent,carto-agent
+0759,반려동물용품 판매,품목별 운영 관리,하네스·리드줄·목줄 고객 리뷰 불만 키워드 분석,echo-agent,radar-agent
+0760,반려동물용품 판매,품목별 운영 관리,하네스·리드줄·목줄 반품·불량률 원인 관리,ops-agent,ghost-agent
+0761,반려동물용품 판매,품목별 운영 관리,하네스·리드줄·목줄 묶음·세트 구성 아이디어,davinci-agent,pricex-agent
+0762,반려동물용품 판매,품목별 운영 관리,하네스·리드줄·목줄 반려동물 종·체급별 추천 가이드 작성,closer-agent,spark-agent
+0763,반려동물용품 판매,품목별 운영 관리,하네스·리드줄·목줄 판매 실적·재고 회전 월간 점검,ops-agent,unit-agent
+0764,반려동물용품 판매,품목별 운영 관리,이동장·카시트·유모차 경쟁 상품 3종 비교표 작성,radar-agent,carto-agent
+0765,반려동물용품 판매,품목별 운영 관리,이동장·카시트·유모차 고객 리뷰 불만 키워드 분석,echo-agent,radar-agent
+0766,반려동물용품 판매,품목별 운영 관리,이동장·카시트·유모차 반품·불량률 원인 관리,ops-agent,ghost-agent
+0767,반려동물용품 판매,품목별 운영 관리,이동장·카시트·유모차 묶음·세트 구성 아이디어,davinci-agent,pricex-agent
+0768,반려동물용품 판매,품목별 운영 관리,이동장·카시트·유모차 반려동물 종·체급별 추천 가이드 작성,closer-agent,spark-agent
+0769,반려동물용품 판매,품목별 운영 관리,이동장·카시트·유모차 판매 실적·재고 회전 월간 점검,ops-agent,unit-agent
+0770,반려동물용품 판매,품목별 운영 관리,미용·목욕용품 경쟁 상품 3종 비교표 작성,radar-agent,carto-agent
+0771,반려동물용품 판매,품목별 운영 관리,미용·목욕용품 고객 리뷰 불만 키워드 분석,echo-agent,radar-agent
+0772,반려동물용품 판매,품목별 운영 관리,미용·목욕용품 반품·불량률 원인 관리,ops-agent,ghost-agent
+0773,반려동물용품 판매,품목별 운영 관리,미용·목욕용품 묶음·세트 구성 아이디어,davinci-agent,pricex-agent
+0774,반려동물용품 판매,품목별 운영 관리,미용·목욕용품 반려동물 종·체급별 추천 가이드 작성,closer-agent,spark-agent
+0775,반려동물용품 판매,품목별 운영 관리,미용·목욕용품 판매 실적·재고 회전 월간 점검,ops-agent,unit-agent
+0776,반려동물용품 판매,품목별 운영 관리,탈취·위생용품 경쟁 상품 3종 비교표 작성,radar-agent,carto-agent
+0777,반려동물용품 판매,품목별 운영 관리,탈취·위생용품 고객 리뷰 불만 키워드 분석,echo-agent,radar-agent
+0778,반려동물용품 판매,품목별 운영 관리,탈취·위생용품 반품·불량률 원인 관리,ops-agent,ghost-agent
+0779,반려동물용품 판매,품목별 운영 관리,탈취·위생용품 묶음·세트 구성 아이디어,davinci-agent,pricex-agent
+0780,반려동물용품 판매,품목별 운영 관리,탈취·위생용품 반려동물 종·체급별 추천 가이드 작성,closer-agent,spark-agent
+0781,반려동물용품 판매,품목별 운영 관리,탈취·위생용품 판매 실적·재고 회전 월간 점검,ops-agent,unit-agent
+0782,반려동물용품 판매,품목별 운영 관리,급식기·급수기 경쟁 상품 3종 비교표 작성,radar-agent,carto-agent
+0783,반려동물용품 판매,품목별 운영 관리,급식기·급수기 고객 리뷰 불만 키워드 분석,echo-agent,radar-agent
+0784,반려동물용품 판매,품목별 운영 관리,급식기·급수기 반품·불량률 원인 관리,ops-agent,ghost-agent
+0785,반려동물용품 판매,품목별 운영 관리,급식기·급수기 묶음·세트 구성 아이디어,davinci-agent,pricex-agent
+0786,반려동물용품 판매,품목별 운영 관리,급식기·급수기 반려동물 종·체급별 추천 가이드 작성,closer-agent,spark-agent
+0787,반려동물용품 판매,품목별 운영 관리,급식기·급수기 판매 실적·재고 회전 월간 점검,ops-agent,unit-agent
+0788,반려동물용품 판매,품목별 운영 관리,하우스·방석·쿨매트 경쟁 상품 3종 비교표 작성,radar-agent,carto-agent
+0789,반려동물용품 판매,품목별 운영 관리,하우스·방석·쿨매트 고객 리뷰 불만 키워드 분석,echo-agent,radar-agent
+0790,반려동물용품 판매,품목별 운영 관리,하우스·방석·쿨매트 반품·불량률 원인 관리,ops-agent,ghost-agent
+0791,반려동물용품 판매,품목별 운영 관리,하우스·방석·쿨매트 묶음·세트 구성 아이디어,davinci-agent,pricex-agent
+0792,반려동물용품 판매,품목별 운영 관리,하우스·방석·쿨매트 반려동물 종·체급별 추천 가이드 작성,closer-agent,spark-agent
+0793,반려동물용품 판매,품목별 운영 관리,하우스·방석·쿨매트 판매 실적·재고 회전 월간 점검,ops-agent,unit-agent
+0794,반려동물용품 판매,품목별 운영 관리,스마트 펫기기(자동급식기·펫캠) 경쟁 상품 3종 비교표 작성,radar-agent,carto-agent
+0795,반려동물용품 판매,품목별 운영 관리,스마트 펫기기(자동급식기·펫캠) 고객 리뷰 불만 키워드 분석,echo-agent,radar-agent
+0796,반려동물용품 판매,품목별 운영 관리,스마트 펫기기(자동급식기·펫캠) 반품·불량률 원인 관리,ops-agent,ghost-agent
+0797,반려동물용품 판매,품목별 운영 관리,스마트 펫기기(자동급식기·펫캠) 묶음·세트 구성 아이디어,davinci-agent,pricex-agent
+0798,반려동물용품 판매,품목별 운영 관리,스마트 펫기기(자동급식기·펫캠) 반려동물 종·체급별 추천 가이드 작성,closer-agent,spark-agent
+0799,반려동물용품 판매,품목별 운영 관리,스마트 펫기기(자동급식기·펫캠) 판매 실적·재고 회전 월간 점검,ops-agent,unit-agent
+0800,반려동물용품 판매,품목별 운영 관리,덴탈·구강용품 경쟁 상품 3종 비교표 작성,radar-agent,carto-agent
+0801,반려동물용품 판매,품목별 운영 관리,덴탈·구강용품 고객 리뷰 불만 키워드 분석,echo-agent,radar-agent
+0802,반려동물용품 판매,품목별 운영 관리,덴탈·구강용품 반품·불량률 원인 관리,ops-agent,ghost-agent
+0803,반려동물용품 판매,품목별 운영 관리,덴탈·구강용품 묶음·세트 구성 아이디어,davinci-agent,pricex-agent
+0804,반려동물용품 판매,품목별 운영 관리,덴탈·구강용품 반려동물 종·체급별 추천 가이드 작성,closer-agent,spark-agent
+0805,반려동물용품 판매,품목별 운영 관리,덴탈·구강용품 판매 실적·재고 회전 월간 점검,ops-agent,unit-agent
+0806,반려동물용품 판매,판매 채널 운영,네이버 스마트스토어 품절·가격 변경 일괄 반영,ops-agent,automaton-agent
+0807,반려동물용품 판매,판매 채널 운영,네이버 스마트스토어 검색 노출 순위 점검,beacon-agent,radar-agent
+0808,반려동물용품 판매,판매 채널 운영,네이버 스마트스토어 반품·교환 처리,ops-agent,closer-agent
+0809,반려동물용품 판매,판매 채널 운영,네이버 스마트스토어 월간 매출·전환율 리포트,radar-agent,compass-agent
+0810,반려동물용품 판매,판매 채널 운영,쿠팡 품절·가격 변경 일괄 반영,ops-agent,automaton-agent
+0811,반려동물용품 판매,판매 채널 운영,쿠팡 검색 노출 순위 점검,beacon-agent,radar-agent
+0812,반려동물용품 판매,판매 채널 운영,쿠팡 반품·교환 처리,ops-agent,closer-agent
+0813,반려동물용품 판매,판매 채널 운영,쿠팡 월간 매출·전환율 리포트,radar-agent,compass-agent
+0814,반려동물용품 판매,판매 채널 운영,자사몰 품절·가격 변경 일괄 반영,ops-agent,automaton-agent
+0815,반려동물용품 판매,판매 채널 운영,자사몰 검색 노출 순위 점검,beacon-agent,radar-agent
+0816,반려동물용품 판매,판매 채널 운영,자사몰 반품·교환 처리,ops-agent,closer-agent
+0817,반려동물용품 판매,판매 채널 운영,자사몰 월간 매출·전환율 리포트,radar-agent,compass-agent
+0818,반려동물용품 판매,판매 채널 운영,11번가 품절·가격 변경 일괄 반영,ops-agent,automaton-agent
+0819,반려동물용품 판매,판매 채널 운영,11번가 검색 노출 순위 점검,beacon-agent,radar-agent
+0820,반려동물용품 판매,판매 채널 운영,11번가 반품·교환 처리,ops-agent,closer-agent
+0821,반려동물용품 판매,판매 채널 운영,11번가 월간 매출·전환율 리포트,radar-agent,compass-agent
+0822,반려동물용품 판매,판매 채널 운영,G마켓·옥션 품절·가격 변경 일괄 반영,ops-agent,automaton-agent
+0823,반려동물용품 판매,판매 채널 운영,G마켓·옥션 검색 노출 순위 점검,beacon-agent,radar-agent
+0824,반려동물용품 판매,판매 채널 운영,G마켓·옥션 반품·교환 처리,ops-agent,closer-agent
+0825,반려동물용품 판매,판매 채널 운영,G마켓·옥션 월간 매출·전환율 리포트,radar-agent,compass-agent
+0826,반려동물용품 판매,판매 채널 운영,카카오톡 선물하기 품절·가격 변경 일괄 반영,ops-agent,automaton-agent
+0827,반려동물용품 판매,판매 채널 운영,카카오톡 선물하기 검색 노출 순위 점검,beacon-agent,radar-agent
+0828,반려동물용품 판매,판매 채널 운영,카카오톡 선물하기 반품·교환 처리,ops-agent,closer-agent
+0829,반려동물용품 판매,판매 채널 운영,카카오톡 선물하기 월간 매출·전환율 리포트,radar-agent,compass-agent
+0830,반려동물용품 판매,판매 채널 운영,어바웃펫 품절·가격 변경 일괄 반영,ops-agent,automaton-agent
+0831,반려동물용품 판매,판매 채널 운영,어바웃펫 검색 노출 순위 점검,beacon-agent,radar-agent
+0832,반려동물용품 판매,판매 채널 운영,어바웃펫 반품·교환 처리,ops-agent,closer-agent
+0833,반려동물용품 판매,판매 채널 운영,어바웃펫 월간 매출·전환율 리포트,radar-agent,compass-agent
+0834,반려동물용품 판매,판매 채널 운영,펫프렌즈 품절·가격 변경 일괄 반영,ops-agent,automaton-agent
+0835,반려동물용품 판매,판매 채널 운영,펫프렌즈 검색 노출 순위 점검,beacon-agent,radar-agent
+0836,반려동물용품 판매,판매 채널 운영,펫프렌즈 반품·교환 처리,ops-agent,closer-agent
+0837,반려동물용품 판매,판매 채널 운영,펫프렌즈 월간 매출·전환율 리포트,radar-agent,compass-agent
+0838,반려동물용품 판매,판매 채널 운영,오늘의집 품절·가격 변경 일괄 반영,ops-agent,automaton-agent
+0839,반려동물용품 판매,판매 채널 운영,오늘의집 검색 노출 순위 점검,beacon-agent,radar-agent
+0840,반려동물용품 판매,판매 채널 운영,오늘의집 반품·교환 처리,ops-agent,closer-agent
+0841,반려동물용품 판매,판매 채널 운영,오늘의집 월간 매출·전환율 리포트,radar-agent,compass-agent
+0842,반려동물용품 판매,판매 채널 운영,인스타그램 샵 품절·가격 변경 일괄 반영,ops-agent,automaton-agent
+0843,반려동물용품 판매,판매 채널 운영,인스타그램 샵 검색 노출 순위 점검,beacon-agent,radar-agent
+0844,반려동물용품 판매,판매 채널 운영,인스타그램 샵 반품·교환 처리,ops-agent,closer-agent
+0845,반려동물용품 판매,판매 채널 운영,인스타그램 샵 월간 매출·전환율 리포트,radar-agent,compass-agent
+0846,반려동물용품 판매,대상별 큐레이션,퍼피 대상 큐레이션 기획전 구성,spark-agent,jobs-agent
+0847,반려동물용품 판매,대상별 큐레이션,퍼피 맞춤 추천 세트 구성,pricex-agent,davinci-agent
+0848,반려동물용품 판매,대상별 큐레이션,성견 대상 큐레이션 기획전 구성,spark-agent,jobs-agent
+0849,반려동물용품 판매,대상별 큐레이션,성견 맞춤 추천 세트 구성,pricex-agent,davinci-agent
+0850,반려동물용품 판매,대상별 큐레이션,시니어견 대상 큐레이션 기획전 구성,spark-agent,jobs-agent
+0851,반려동물용품 판매,대상별 큐레이션,시니어견 맞춤 추천 세트 구성,pricex-agent,davinci-agent
+0852,반려동물용품 판매,대상별 큐레이션,소형견 대상 큐레이션 기획전 구성,spark-agent,jobs-agent
+0853,반려동물용품 판매,대상별 큐레이션,소형견 맞춤 추천 세트 구성,pricex-agent,davinci-agent
+0854,반려동물용품 판매,대상별 큐레이션,대형견 대상 큐레이션 기획전 구성,spark-agent,jobs-agent
+0855,반려동물용품 판매,대상별 큐레이션,대형견 맞춤 추천 세트 구성,pricex-agent,davinci-agent
+0856,반려동물용품 판매,대상별 큐레이션,키튼 대상 큐레이션 기획전 구성,spark-agent,jobs-agent
+0857,반려동물용품 판매,대상별 큐레이션,키튼 맞춤 추천 세트 구성,pricex-agent,davinci-agent
+0858,반려동물용품 판매,대상별 큐레이션,성묘 대상 큐레이션 기획전 구성,spark-agent,jobs-agent
+0859,반려동물용품 판매,대상별 큐레이션,성묘 맞춤 추천 세트 구성,pricex-agent,davinci-agent
+0860,반려동물용품 판매,대상별 큐레이션,시니어묘 대상 큐레이션 기획전 구성,spark-agent,jobs-agent
+0861,반려동물용품 판매,대상별 큐레이션,시니어묘 맞춤 추천 세트 구성,pricex-agent,davinci-agent
+0862,반려동물용품 판매,대상별 큐레이션,다묘 가정 대상 큐레이션 기획전 구성,spark-agent,jobs-agent
+0863,반려동물용품 판매,대상별 큐레이션,다묘 가정 맞춤 추천 세트 구성,pricex-agent,davinci-agent
+0864,반려동물용품 판매,대상별 큐레이션,초보 반려인 대상 큐레이션 기획전 구성,spark-agent,jobs-agent
+0865,반려동물용품 판매,대상별 큐레이션,초보 반려인 맞춤 추천 세트 구성,pricex-agent,davinci-agent
+0866,반려동물용품 판매,대상별 큐레이션,1인 가구 반려인 대상 큐레이션 기획전 구성,spark-agent,jobs-agent
+0867,반려동물용품 판매,대상별 큐레이션,1인 가구 반려인 맞춤 추천 세트 구성,pricex-agent,davinci-agent
+0868,반려동물용품 판매,대상별 큐레이션,소동물(햄스터·토끼) 대상 큐레이션 기획전 구성,spark-agent,jobs-agent
+0869,반려동물용품 판매,대상별 큐레이션,소동물(햄스터·토끼) 맞춤 추천 세트 구성,pricex-agent,davinci-agent
+0870,반려동물용품 판매,자사몰 고객 경험 개선,자사몰 메인 화면 개편,uxis-agent,swag
+0871,반려동물용품 판매,자사몰 고객 경험 개선,상품 검색·필터(견종·체중·연령) 개선,uxis-agent,swag
+0872,반려동물용품 판매,자사몰 고객 경험 개선,상품 비교 기능 도입 검토,uxis-agent,ghost-agent
+0873,반려동물용품 판매,자사몰 고객 경험 개선,리뷰 사진 노출 방식 개선,uxis-agent,loyal-agent
+0874,반려동물용품 판매,자사몰 고객 경험 개선,결제 단계 축소,uxis-agent,tester-agent
+0875,반려동물용품 판매,자사몰 고객 경험 개선,모바일 페이지 속도 개선,swag,tester-agent
+0876,반려동물용품 판매,자사몰 고객 경험 개선,장바구니 함께 사면 좋은 상품 추천,uxis-agent,datawell-agent
+0877,반려동물용품 판매,자사몰 고객 경험 개선,펫 프로필 기반 맞춤 추천,datawell-agent,uxis-agent
+0878,반려동물용품 판매,자사몰 고객 경험 개선,정기배송 관리 화면 개선,uxis-agent,swag
+0879,반려동물용품 판매,자사몰 고객 경험 개선,배송 조회 화면 개선,uxis-agent,swag
+0880,반려동물용품 판매,자사몰 고객 경험 개선,고객센터·FAQ 페이지 개편,uxis-agent,closer-agent
+0881,홈페이지 제작 판매,제작 서비스 상품 구성,기업·브랜드 홈페이지 표준 제작 일정(주 단위) 정의,ops-agent,forge
+0882,홈페이지 제작 판매,제작 서비스 상품 구성,기업·브랜드 홈페이지 필수 기능 체크리스트 작성,forge,uxis-agent
+0883,홈페이지 제작 판매,제작 서비스 상품 구성,기업·브랜드 홈페이지 자주 묻는 질문 답변 작성,closer-agent,quill-agent
+0884,홈페이지 제작 판매,제작 서비스 상품 구성,기업·브랜드 홈페이지 납품까지 품질 체크리스트 작성,tester-agent,ops-agent
+0885,홈페이지 제작 판매,제작 서비스 상품 구성,기업·브랜드 홈페이지 경쟁 업체 가격 조사,carto-agent,pricex-agent
+0886,홈페이지 제작 판매,제작 서비스 상품 구성,쇼핑몰(자사몰) 표준 제작 일정(주 단위) 정의,ops-agent,forge
+0887,홈페이지 제작 판매,제작 서비스 상품 구성,쇼핑몰(자사몰) 필수 기능 체크리스트 작성,forge,uxis-agent
+0888,홈페이지 제작 판매,제작 서비스 상품 구성,쇼핑몰(자사몰) 자주 묻는 질문 답변 작성,closer-agent,quill-agent
+0889,홈페이지 제작 판매,제작 서비스 상품 구성,쇼핑몰(자사몰) 납품까지 품질 체크리스트 작성,tester-agent,ops-agent
+0890,홈페이지 제작 판매,제작 서비스 상품 구성,쇼핑몰(자사몰) 경쟁 업체 가격 조사,carto-agent,pricex-agent
+0891,홈페이지 제작 판매,제작 서비스 상품 구성,랜딩페이지 표준 제작 일정(주 단위) 정의,ops-agent,forge
+0892,홈페이지 제작 판매,제작 서비스 상품 구성,랜딩페이지 필수 기능 체크리스트 작성,forge,uxis-agent
+0893,홈페이지 제작 판매,제작 서비스 상품 구성,랜딩페이지 자주 묻는 질문 답변 작성,closer-agent,quill-agent
+0894,홈페이지 제작 판매,제작 서비스 상품 구성,랜딩페이지 납품까지 품질 체크리스트 작성,tester-agent,ops-agent
+0895,홈페이지 제작 판매,제작 서비스 상품 구성,랜딩페이지 경쟁 업체 가격 조사,carto-agent,pricex-agent
+0896,홈페이지 제작 판매,제작 서비스 상품 구성,예약·상담 사이트 표준 제작 일정(주 단위) 정의,ops-agent,forge
+0897,홈페이지 제작 판매,제작 서비스 상품 구성,예약·상담 사이트 필수 기능 체크리스트 작성,forge,uxis-agent
+0898,홈페이지 제작 판매,제작 서비스 상품 구성,예약·상담 사이트 자주 묻는 질문 답변 작성,closer-agent,quill-agent
+0899,홈페이지 제작 판매,제작 서비스 상품 구성,예약·상담 사이트 납품까지 품질 체크리스트 작성,tester-agent,ops-agent
+0900,홈페이지 제작 판매,제작 서비스 상품 구성,예약·상담 사이트 경쟁 업체 가격 조사,carto-agent,pricex-agent
+0901,홈페이지 제작 판매,제작 서비스 상품 구성,포트폴리오 사이트 표준 제작 일정(주 단위) 정의,ops-agent,forge
+0902,홈페이지 제작 판매,제작 서비스 상품 구성,포트폴리오 사이트 필수 기능 체크리스트 작성,forge,uxis-agent
+0903,홈페이지 제작 판매,제작 서비스 상품 구성,포트폴리오 사이트 자주 묻는 질문 답변 작성,closer-agent,quill-agent
+0904,홈페이지 제작 판매,제작 서비스 상품 구성,포트폴리오 사이트 납품까지 품질 체크리스트 작성,tester-agent,ops-agent
+0905,홈페이지 제작 판매,제작 서비스 상품 구성,포트폴리오 사이트 경쟁 업체 가격 조사,carto-agent,pricex-agent
+0906,홈페이지 제작 판매,제작 서비스 상품 구성,동물병원 홈페이지 표준 제작 일정(주 단위) 정의,ops-agent,forge
+0907,홈페이지 제작 판매,제작 서비스 상품 구성,동물병원 홈페이지 필수 기능 체크리스트 작성,forge,uxis-agent
+0908,홈페이지 제작 판매,제작 서비스 상품 구성,동물병원 홈페이지 자주 묻는 질문 답변 작성,closer-agent,quill-agent
+0909,홈페이지 제작 판매,제작 서비스 상품 구성,동물병원 홈페이지 납품까지 품질 체크리스트 작성,tester-agent,ops-agent
+0910,홈페이지 제작 판매,제작 서비스 상품 구성,동물병원 홈페이지 경쟁 업체 가격 조사,carto-agent,pricex-agent
+0911,홈페이지 제작 판매,제작 서비스 상품 구성,펫샵·애견카페 홈페이지 표준 제작 일정(주 단위) 정의,ops-agent,forge
+0912,홈페이지 제작 판매,제작 서비스 상품 구성,펫샵·애견카페 홈페이지 필수 기능 체크리스트 작성,forge,uxis-agent
+0913,홈페이지 제작 판매,제작 서비스 상품 구성,펫샵·애견카페 홈페이지 자주 묻는 질문 답변 작성,closer-agent,quill-agent
+0914,홈페이지 제작 판매,제작 서비스 상품 구성,펫샵·애견카페 홈페이지 납품까지 품질 체크리스트 작성,tester-agent,ops-agent
+0915,홈페이지 제작 판매,제작 서비스 상품 구성,펫샵·애견카페 홈페이지 경쟁 업체 가격 조사,carto-agent,pricex-agent
+0916,홈페이지 제작 판매,제작 서비스 상품 구성,미용샵 예약 사이트 표준 제작 일정(주 단위) 정의,ops-agent,forge
+0917,홈페이지 제작 판매,제작 서비스 상품 구성,미용샵 예약 사이트 필수 기능 체크리스트 작성,forge,uxis-agent
+0918,홈페이지 제작 판매,제작 서비스 상품 구성,미용샵 예약 사이트 자주 묻는 질문 답변 작성,closer-agent,quill-agent
+0919,홈페이지 제작 판매,제작 서비스 상품 구성,미용샵 예약 사이트 납품까지 품질 체크리스트 작성,tester-agent,ops-agent
+0920,홈페이지 제작 판매,제작 서비스 상품 구성,미용샵 예약 사이트 경쟁 업체 가격 조사,carto-agent,pricex-agent
+0921,홈페이지 제작 판매,제작 서비스 상품 구성,기존 사이트 리뉴얼 표준 제작 일정(주 단위) 정의,ops-agent,forge
+0922,홈페이지 제작 판매,제작 서비스 상품 구성,기존 사이트 리뉴얼 필수 기능 체크리스트 작성,forge,uxis-agent
+0923,홈페이지 제작 판매,제작 서비스 상품 구성,기존 사이트 리뉴얼 자주 묻는 질문 답변 작성,closer-agent,quill-agent
+0924,홈페이지 제작 판매,제작 서비스 상품 구성,기존 사이트 리뉴얼 납품까지 품질 체크리스트 작성,tester-agent,ops-agent
+0925,홈페이지 제작 판매,제작 서비스 상품 구성,기존 사이트 리뉴얼 경쟁 업체 가격 조사,carto-agent,pricex-agent
+0926,홈페이지 제작 판매,제작 서비스 상품 구성,유지보수 월 구독 표준 제작 일정(주 단위) 정의,ops-agent,forge
+0927,홈페이지 제작 판매,제작 서비스 상품 구성,유지보수 월 구독 필수 기능 체크리스트 작성,forge,uxis-agent
+0928,홈페이지 제작 판매,제작 서비스 상품 구성,유지보수 월 구독 자주 묻는 질문 답변 작성,closer-agent,quill-agent
+0929,홈페이지 제작 판매,제작 서비스 상품 구성,유지보수 월 구독 납품까지 품질 체크리스트 작성,tester-agent,ops-agent
+0930,홈페이지 제작 판매,제작 서비스 상품 구성,유지보수 월 구독 경쟁 업체 가격 조사,carto-agent,pricex-agent
+0931,홈페이지 제작 판매,제작 서비스 상품 구성,SEO·검색 노출 패키지 표준 제작 일정(주 단위) 정의,ops-agent,forge
+0932,홈페이지 제작 판매,제작 서비스 상품 구성,SEO·검색 노출 패키지 필수 기능 체크리스트 작성,forge,uxis-agent
+0933,홈페이지 제작 판매,제작 서비스 상품 구성,SEO·검색 노출 패키지 자주 묻는 질문 답변 작성,closer-agent,quill-agent
+0934,홈페이지 제작 판매,제작 서비스 상품 구성,SEO·검색 노출 패키지 납품까지 품질 체크리스트 작성,tester-agent,ops-agent
+0935,홈페이지 제작 판매,제작 서비스 상품 구성,SEO·검색 노출 패키지 경쟁 업체 가격 조사,carto-agent,pricex-agent
+0936,홈페이지 제작 판매,제작 서비스 상품 구성,호스팅·도메인 대행 표준 제작 일정(주 단위) 정의,ops-agent,forge
+0937,홈페이지 제작 판매,제작 서비스 상품 구성,호스팅·도메인 대행 필수 기능 체크리스트 작성,forge,uxis-agent
+0938,홈페이지 제작 판매,제작 서비스 상품 구성,호스팅·도메인 대행 자주 묻는 질문 답변 작성,closer-agent,quill-agent
+0939,홈페이지 제작 판매,제작 서비스 상품 구성,호스팅·도메인 대행 납품까지 품질 체크리스트 작성,tester-agent,ops-agent
+0940,홈페이지 제작 판매,제작 서비스 상품 구성,호스팅·도메인 대행 경쟁 업체 가격 조사,carto-agent,pricex-agent
+0941,홈페이지 제작 판매,업종별 제작 요구사항,동물병원 필수 페이지·기능 정의,uxis-agent,forge
+0942,홈페이지 제작 판매,업종별 제작 요구사항,동물병원 맞춤 제안 문구 작성,quill-agent,closer-agent
+0943,홈페이지 제작 판매,업종별 제작 요구사항,동물병원 레퍼런스 사이트 조사,radar-agent,uxis-agent
+0944,홈페이지 제작 판매,업종별 제작 요구사항,동물병원 수의료 광고 표현 주의사항 확인,aegis-agent,lex-agent
+0945,홈페이지 제작 판매,업종별 제작 요구사항,펫샵 필수 페이지·기능 정의,uxis-agent,forge
+0946,홈페이지 제작 판매,업종별 제작 요구사항,펫샵 맞춤 제안 문구 작성,quill-agent,closer-agent
+0947,홈페이지 제작 판매,업종별 제작 요구사항,펫샵 레퍼런스 사이트 조사,radar-agent,uxis-agent
+0948,홈페이지 제작 판매,업종별 제작 요구사항,펫샵 업종 광고·표시 주의사항 확인,aegis-agent,lex-agent
+0949,홈페이지 제작 판매,업종별 제작 요구사항,애견미용샵 필수 페이지·기능 정의,uxis-agent,forge
+0950,홈페이지 제작 판매,업종별 제작 요구사항,애견미용샵 맞춤 제안 문구 작성,quill-agent,closer-agent
+0951,홈페이지 제작 판매,업종별 제작 요구사항,애견미용샵 레퍼런스 사이트 조사,radar-agent,uxis-agent
+0952,홈페이지 제작 판매,업종별 제작 요구사항,애견미용샵 업종 광고·표시 주의사항 확인,aegis-agent,lex-agent
+0953,홈페이지 제작 판매,업종별 제작 요구사항,애견카페·펫호텔 필수 페이지·기능 정의,uxis-agent,forge
+0954,홈페이지 제작 판매,업종별 제작 요구사항,애견카페·펫호텔 맞춤 제안 문구 작성,quill-agent,closer-agent
+0955,홈페이지 제작 판매,업종별 제작 요구사항,애견카페·펫호텔 레퍼런스 사이트 조사,radar-agent,uxis-agent
+0956,홈페이지 제작 판매,업종별 제작 요구사항,애견카페·펫호텔 업종 광고·표시 주의사항 확인,aegis-agent,lex-agent
+0957,홈페이지 제작 판매,업종별 제작 요구사항,반려동물 훈련소 필수 페이지·기능 정의,uxis-agent,forge
+0958,홈페이지 제작 판매,업종별 제작 요구사항,반려동물 훈련소 맞춤 제안 문구 작성,quill-agent,closer-agent
+0959,홈페이지 제작 판매,업종별 제작 요구사항,반려동물 훈련소 레퍼런스 사이트 조사,radar-agent,uxis-agent
+0960,홈페이지 제작 판매,업종별 제작 요구사항,반려동물 훈련소 업종 광고·표시 주의사항 확인,aegis-agent,lex-agent
+0961,홈페이지 제작 판매,업종별 제작 요구사항,반려동물 장례식장 필수 페이지·기능 정의,uxis-agent,forge
+0962,홈페이지 제작 판매,업종별 제작 요구사항,반려동물 장례식장 맞춤 제안 문구 작성,quill-agent,closer-agent
+0963,홈페이지 제작 판매,업종별 제작 요구사항,반려동물 장례식장 레퍼런스 사이트 조사,radar-agent,uxis-agent
+0964,홈페이지 제작 판매,업종별 제작 요구사항,반려동물 장례식장 업종 광고·표시 주의사항 확인,aegis-agent,lex-agent
+0965,홈페이지 제작 판매,업종별 제작 요구사항,카페·음식점 필수 페이지·기능 정의,uxis-agent,forge
+0966,홈페이지 제작 판매,업종별 제작 요구사항,카페·음식점 맞춤 제안 문구 작성,quill-agent,closer-agent
+0967,홈페이지 제작 판매,업종별 제작 요구사항,카페·음식점 레퍼런스 사이트 조사,radar-agent,uxis-agent
+0968,홈페이지 제작 판매,업종별 제작 요구사항,카페·음식점 업종 광고·표시 주의사항 확인,aegis-agent,lex-agent
+0969,홈페이지 제작 판매,업종별 제작 요구사항,병의원 필수 페이지·기능 정의,uxis-agent,forge
+0970,홈페이지 제작 판매,업종별 제작 요구사항,병의원 맞춤 제안 문구 작성,quill-agent,closer-agent
+0971,홈페이지 제작 판매,업종별 제작 요구사항,병의원 레퍼런스 사이트 조사,radar-agent,uxis-agent
+0972,홈페이지 제작 판매,업종별 제작 요구사항,병의원 의료광고 사전심의 주의사항 확인,aegis-agent,lex-agent
+0973,홈페이지 제작 판매,업종별 제작 요구사항,학원·교육 필수 페이지·기능 정의,uxis-agent,forge
+0974,홈페이지 제작 판매,업종별 제작 요구사항,학원·교육 맞춤 제안 문구 작성,quill-agent,closer-agent
+0975,홈페이지 제작 판매,업종별 제작 요구사항,학원·교육 레퍼런스 사이트 조사,radar-agent,uxis-agent
+0976,홈페이지 제작 판매,업종별 제작 요구사항,학원·교육 교습비 게시 의무 주의사항 확인,aegis-agent,lex-agent
+0977,홈페이지 제작 판매,업종별 제작 요구사항,인테리어·시공 필수 페이지·기능 정의,uxis-agent,forge
+0978,홈페이지 제작 판매,업종별 제작 요구사항,인테리어·시공 맞춤 제안 문구 작성,quill-agent,closer-agent
+0979,홈페이지 제작 판매,업종별 제작 요구사항,인테리어·시공 레퍼런스 사이트 조사,radar-agent,uxis-agent
+0980,홈페이지 제작 판매,업종별 제작 요구사항,인테리어·시공 업종 광고·표시 주의사항 확인,aegis-agent,lex-agent
+0981,홈페이지 제작 판매,업종별 제작 요구사항,법률·세무 사무소 필수 페이지·기능 정의,uxis-agent,forge
+0982,홈페이지 제작 판매,업종별 제작 요구사항,법률·세무 사무소 맞춤 제안 문구 작성,quill-agent,closer-agent
+0983,홈페이지 제작 판매,업종별 제작 요구사항,법률·세무 사무소 레퍼런스 사이트 조사,radar-agent,uxis-agent
+0984,홈페이지 제작 판매,업종별 제작 요구사항,법률·세무 사무소 전문직 광고 규정 주의사항 확인,aegis-agent,lex-agent
+0985,홈페이지 제작 판매,업종별 제작 요구사항,스타트업·SaaS 필수 페이지·기능 정의,uxis-agent,forge
+0986,홈페이지 제작 판매,업종별 제작 요구사항,스타트업·SaaS 맞춤 제안 문구 작성,quill-agent,closer-agent
+0987,홈페이지 제작 판매,업종별 제작 요구사항,스타트업·SaaS 레퍼런스 사이트 조사,radar-agent,uxis-agent
+0988,홈페이지 제작 판매,업종별 제작 요구사항,스타트업·SaaS 업종 광고·표시 주의사항 확인,aegis-agent,lex-agent
+0989,홈페이지 제작 판매,업종별 제작 요구사항,온라인 셀러 필수 페이지·기능 정의,uxis-agent,forge
+0990,홈페이지 제작 판매,업종별 제작 요구사항,온라인 셀러 맞춤 제안 문구 작성,quill-agent,closer-agent
+0991,홈페이지 제작 판매,업종별 제작 요구사항,온라인 셀러 레퍼런스 사이트 조사,radar-agent,uxis-agent
+0992,홈페이지 제작 판매,업종별 제작 요구사항,온라인 셀러 업종 광고·표시 주의사항 확인,aegis-agent,lex-agent
+0993,홈페이지 제작 판매,업종별 제작 요구사항,숙박·펜션 필수 페이지·기능 정의,uxis-agent,forge
+0994,홈페이지 제작 판매,업종별 제작 요구사항,숙박·펜션 맞춤 제안 문구 작성,quill-agent,closer-agent
+0995,홈페이지 제작 판매,업종별 제작 요구사항,숙박·펜션 레퍼런스 사이트 조사,radar-agent,uxis-agent
+0996,홈페이지 제작 판매,업종별 제작 요구사항,숙박·펜션 요금·환불 규정 고지 주의사항 확인,aegis-agent,lex-agent
+0997,홈페이지 제작 판매,업종별 제작 요구사항,피트니스·필라테스 필수 페이지·기능 정의,uxis-agent,forge
+0998,홈페이지 제작 판매,업종별 제작 요구사항,피트니스·필라테스 맞춤 제안 문구 작성,quill-agent,closer-agent
+0999,홈페이지 제작 판매,업종별 제작 요구사항,피트니스·필라테스 레퍼런스 사이트 조사,radar-agent,uxis-agent
+1000,홈페이지 제작 판매,업종별 제작 요구사항,피트니스·필라테스 업종 광고·표시 주의사항 확인,aegis-agent,lex-agent

@@ -12,6 +12,22 @@ Claude Code 기준 `~/.claude/skills/` 아래에 원하는 에이전트 폴더�
 cp -r agents/*/* ~/.claude/skills/
 ```
 
+## Codex에서 사용
+Codex용 스킬은 `.agents/skills/`에 있고, 저장소 지침은 `AGENTS.md`입니다.
+
+- **이 저장소 안에서:** 폴더를 Codex로 열면 바로 인식됩니다. 설치가 필요 없습니다.
+- **모든 폴더에서:** Node.js가 있는 PC에서 아래를 실행하면 `~/.agents/skills/`에 설치됩니다. 이미 있는 스킬은 건너뛰고, `--force`를 붙이면 기존 폴더를 백업한 뒤 교체합니다.
+```bash
+node codex/zetvis-codex.mjs install
+```
+- **부르는 법:** "자비스, …"로 요청하거나 `$harrison`, `$spark-agent`처럼 이름을 직접 부릅니다. 설치 후에는 Codex를 다시 시작하세요.
+- **자동 호출:** 총괄 4개(`zarvis-orchestrator`·`harrison`·`forge`·`money`)만 자동으로 불립니다. 나머지 86개는 총괄이 배분하거나 `$이름`으로 부릅니다. Codex의 스킬 목록 용량 제한 때문입니다.
+- **수정할 때:** 원본은 `agents/`입니다. 원본을 고친 뒤 아래 두 명령을 실행하고 함께 커밋하세요.
+```bash
+node codex/zetvis-codex.mjs build
+node codex/zetvis-codex.mjs check
+```
+
 ## 코어 (총괄·비서·개발 총괄) — `00_core` (4개)
 
 | 에이전트 | 역할 |

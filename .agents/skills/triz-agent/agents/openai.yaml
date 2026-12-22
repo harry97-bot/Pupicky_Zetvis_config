@@ -1,0 +1,6 @@
+interface:
+  display_name: "ZETVIS TRIZ"
+  short_description: "ZETVIS 발명혁신랩 서브 에이전트 TRIZ(모순 해결사)"
+  default_prompt: "$triz-agent 스킬로 이 업무를 처리해줘."
+policy:
+  allow_implicit_invocation: false

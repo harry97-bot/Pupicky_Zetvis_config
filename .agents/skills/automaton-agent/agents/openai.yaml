@@ -1,0 +1,6 @@
+interface:
+  display_name: "ZETVIS AUTOMATON"
+  short_description: "ZETVIS 개발자동화랩 서브 에이전트 AUTOMATON(업무 자동화 설계자)"
+  default_prompt: "$automaton-agent 스킬로 이 업무를 처리해줘."
+policy:
+  allow_implicit_invocation: false

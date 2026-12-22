@@ -1,0 +1,6 @@
+interface:
+  display_name: "ZETVIS DAVINCI"
+  short_description: "ZETVIS 발명혁신랩 서브 에이전트 DAVINCI(융합 발명가)"
+  default_prompt: "$davinci-agent 스킬로 이 업무를 처리해줘."
+policy:
+  allow_implicit_invocation: false
